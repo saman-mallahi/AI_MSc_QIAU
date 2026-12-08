@@ -1,0 +1,16 @@
+{
+  "name": "ai-msc-qiau",
+  "version": "1.0.0",
+  "description": "AI_MSc_QIAU — دانشنامهٔ تعاملی ارشد هوش مصنوعی با یادداشت، گراف دانش و ذخیره‌سازی KV / R2 / Google Drive روی Cloudflare",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "admin": "node scripts/admin.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "dev": "wrangler dev",
+    "test": "node test/smoke.mjs && node test/auth.mjs"
+  },
+  "devDependencies": { "wrangler": "^4" }
+}

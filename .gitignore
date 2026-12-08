@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.dev.vars
+.deploy.log
+.secrets.json
+.DS_Store
+Thumbs.db
+.deploy.json
+assets/
+.panel-pw.json

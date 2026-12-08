@@ -1,0 +1,7 @@
+# برای اجرای محلی (npx wrangler dev): این فایل را با نام .dev.vars کپی و مقدار بدهید
+APP_PASSWORD=change-me
+SESSION_SECRET=any-long-random-string
+# فقط برای STORAGE=gdrive:
+# GDRIVE_CLIENT_ID=
+# GDRIVE_CLIENT_SECRET=
+# GDRIVE_REFRESH_TOKEN=

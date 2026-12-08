@@ -1,0 +1,91 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI_MSc_QIAU — Admin panel</title>
+<style>:root{--bg:#f6f8fb;--fg:#1a2533;--card:#fff;--line:#cfd9e4;--acc:#1f6feb;--ok:#1a9b6c;--err:#d6453d;--mut:#5b6b7e}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1621;--fg:#e8eef5;--card:#142030;--line:#2c3e54;--acc:#6aa8ff;--mut:#9fb0c3}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 system-ui,Vazirmatn,Tahoma,sans-serif}[dir=rtl] body{font-family:Vazirmatn,Tahoma,system-ui,sans-serif}
+header{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:2}header h1{font-size:1.05rem;margin:0}
+main{max-width:1000px;margin:auto;padding:16px;display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}@media(min-width:900px){main{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.wide{grid-column:1/-1}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;min-width:0}.card h2{margin:0 0 8px;font-size:1rem}.mut{color:var(--mut);font-size:.88rem}
+label{display:block;margin:8px 0 2px;font-size:.88rem}input,select,button{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:8px 10px;max-width:100%}input,select{width:100%}
+button{cursor:pointer;width:auto}button.p{background:var(--acc);border-color:var(--acc);color:#fff}button:disabled{opacity:.5;cursor:not-allowed}.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.chip{display:inline-block;padding:1px 10px;border-radius:99px;border:1px solid var(--line);font-size:.82rem;margin:2px}.ok{color:var(--ok)}.bad{color:var(--err)}
+pre{margin:0;background:#0b1118;color:#d7e3f0;padding:12px;border-radius:10px;height:320px;overflow:auto;font:12.5px/1.55 ui-monospace,Consolas,monospace;white-space:pre-wrap;word-break:break-all;direction:ltr;text-align:left}pre .head{color:#6aa8ff;font-weight:700}pre .err{color:#ff8b84}pre .ok{color:#5be3b0}pre a{color:#8cc2ff}
+details summary{cursor:pointer}.hide{display:none}</style></head><body>
+<header><h1>☁ AI_MSc_QIAU — <span data-i="title">Admin panel</span></h1><div><button id="lang">فارسی</button></div></header>
+<main>
+<section class="card wide"><h2 data-i="status">Status</h2><div id="st" class="mut">…</div></section>
+<section class="card"><h2 data-i="dep">Deploy / update on Cloudflare</h2><p class="mut" data-i="depd">Uploads the current app version. The first time it signs you in to Cloudflare (a browser tab opens).</p>
+<div id="first"><label data-i="wname">Worker name (first time only)</label><input id="name" placeholder="ai-msc-qiau" value="ai-msc-qiau"><label data-i="pw">App password (first time, at least 8 characters)</label><input id="pw" type="password" autocomplete="new-password"></div>
+<label data-i="store">Storage</label><select id="storage"><option value="">(keep current)</option><option value="kv">Cloudflare KV — free, no card, files up to 25MB</option><option value="r2">Cloudflare R2 — needs activation/card</option><option value="gdrive">Google Drive — real folder in your Drive, up to 40MB/file</option></select>
+<p class="mut" data-i="switchnote">Changing storage is safe: your files are copied automatically the first time you open the site afterwards.</p>
+<div id="gbox" class="hide"><label>Google Client ID</label><input id="gid"><label>Google Client Secret</label><input id="gsec" type="password"><details><summary class="mut" data-i="gguide">How to get these (one time, free)</summary><ol class="mut"><li>console.cloud.google.com → new project</li><li>APIs &amp; Services → Library → enable “Google Drive API”</li><li>OAuth consent screen → External → at the end click “Publish app”</li><li>Credentials → Create credentials → OAuth client ID → “Desktop app” → copy Client ID and Secret</li></ol></details></div>
+<details style="margin:10px 0"><summary class="mut">Optional: let users connect their own Google Drive</summary><p class="mut">Create a second OAuth client of type <b>Web application</b> in the same Google project, add the authorized redirect URI <code>https://YOUR-WORKER.workers.dev/oauth/google/callback</code>, publish the app, and paste its ID/Secret here. Leave empty to keep users on the server storage only.</p><label>Web client ID</label><input id="ugid"><label>Web client secret</label><input id="ugsec" type="password"></details>
+<details style="margin:10px 0"><summary class="mut">Optional: e-mail verification for sign-ups (Brevo, free)</summary><p class="mut">Create a free Brevo account, add and confirm a sender e-mail (Senders), then create an API key (SMTP &amp; API). Users then sign up with e-mail + 6-digit code and can reset their password by e-mail.</p><label>Brevo API key</label><input id="bkey" type="password"><label>Sender e-mail (confirmed in Brevo)</label><input id="bfrom" dir="ltr"></details>
+<div id="bbox" class="hide"><label>R2 bucket name</label><input id="bucket" placeholder="ai-msc-qiau-data"></div>
+<div class="row"><button class="p" id="deploy" data-i="deploy">Deploy</button></div></section>
+<section class="card"><h2 data-i="pwt">App password</h2><p class="mut" data-i="pwd">You can also change the password inside the site (Profile page). Use this to reset it if you forgot it; it also signs out all devices.</p><label data-i="npw">New password</label><input id="pw2" type="password" autocomplete="new-password"><div class="row"><button id="chpw" data-i="chpw">Change password</button></div>
+<hr style="border:0;border-top:1px solid var(--line);margin:14px 0"><h2 data-i="gt">Google Drive sign-in</h2><p class="mut" data-i="gd">Sign in again (e.g. if the token expired). Uses the Client ID/Secret typed in the deploy card.</p><div class="row"><button id="reauth" data-i="reauth">Sign in to Google Drive</button></div></section>
+<section class="card"><h2 data-i="lt">Run locally on this computer</h2><p class="mut" data-i="ld">No Cloudflare needed. Data stays in a folder (can be inside a synced Google Drive folder) or goes directly to Google Drive.</p>
+<label data-i="lstore">Storage</label><select id="lst"><option value="folder">Folder</option><option value="gdrive">Google Drive (direct)</option></select>
+<div id="ldirb"><label data-i="ldir">Folder</label><input id="ldir" value="assets"></div><div id="lgb" class="hide mut"><span data-i="lgn">Google credentials come from the deploy card; sign in once:</span> <button id="lg" data-i="lgbtn">Google sign-in (local)</button></div>
+<label data-i="lport">Port</label><input id="lport" value="8787"><label data-i="lpw">Password (optional, empty = no password, this device only)</label><input id="lpw" type="password" autocomplete="new-password">
+<div class="row"><button class="p" id="lstart" data-i="lstart">Start</button><button id="lstop" data-i="lstop">Stop</button><a id="llink" class="hide" target="_blank" rel="noopener">Open ↗</a></div></section>
+<section class="card"><h2>GitHub</h2><p class="mut" data-i="ght">Create a repository for the project and push it (needs the GitHub CLI “gh”).</p><label data-i="grepo">Repository name</label><input id="repo" value="AI_MSc_QIAU"><label style="display:flex;gap:8px;align-items:center"><input id="pub" type="checkbox" style="width:auto"> <span data-i="gpub">Public repository</span></label><div class="row"><button id="gh" data-i="gh">Create &amp; push</button></div></section>
+<section class="card"><h2>Saved passwords / رمزهای ذخیره‌شده</h2><p class="mut">Only passwords typed in this panel are remembered, in a local file on this device (.panel-pw.json). A password changed from the site's Profile page cannot be recovered here. / فقط رمزهایی که در همین پنل وارد کرده‌اید روی همین دستگاه ذخیره می‌شود. رمز تغییرداده‌شده از صفحهٔ پروفایل سایت قابل بازیابی نیست.</p><div class="row"><button id="pwshow">Show / نمایش</button></div><pre id="pwout" class="hide"></pre></section>
+<section class="card wide"><h2 style="display:flex;justify-content:space-between"><span data-i="log">Activity log</span><span><span id="jst" class="mut"></span> <button id="clr" data-i="clr">Clear</button></span></h2><pre id="log"></pre></section>
+</main>
+<script>
+const $=s=>document.querySelector(s),H=window.__t||'';
+const T={en:{title:'Admin panel',status:'Status',dep:'Deploy / update on Cloudflare',depd:'Uploads the current app version. The first time it signs you in to Cloudflare (a browser tab opens).',wname:'Worker name (first time only)',pw:'Admin password (first time, at least 8 characters). Login username: admin',store:'Storage',switchnote:'Changing storage is safe: your files are copied automatically the first time you open the site afterwards.',gguide:'How to get these (one time, free)',deploy:'Deploy',pwt:'Admin password',pwd:'You can also change the password inside the site (Profile page). Use this to reset it if you forgot it; it also signs out all devices.',npw:'New password',chpw:'Change password',gt:'Google Drive sign-in',gd:'Sign in again (e.g. if the token expired). Uses the Client ID/Secret typed in the deploy card.',reauth:'Sign in to Google Drive',lt:'Run locally on this computer',ld:'No Cloudflare needed. Data stays in a folder (can be inside a synced Google Drive folder) or goes directly to Google Drive.',lstore:'Storage',ldir:'Folder',lgn:'Google credentials come from the deploy card; sign in once:',lgbtn:'Google sign-in (local)',lport:'Port',lpw:'Password (optional, empty = no password, this device only)',lstart:'Start',lstop:'Stop',ght:'Create a repository for the project and push it (needs the GitHub CLI “gh”).',grepo:'Repository name',gpub:'Public repository',gh:'Create & push',log:'Activity log',clr:'Clear',lang:'فارسی'},
+fa:{title:'پنل مدیریتی',status:'وضعیت',dep:'استقرار / به‌روزرسانی روی Cloudflare',depd:'نسخهٔ فعلی برنامه را آپلود می‌کند. بار اول وارد حساب Cloudflare می‌شوید (یک تب مرورگر باز می‌شود).',wname:'نام Worker (فقط بار اول)',pw:'رمز مدیر (بار اول، حداقل ۸ نویسه). نام کاربری ورود: admin',store:'ذخیره‌ساز',switchnote:'تعویض ذخیره‌ساز امن است: بعد از آن، اولین‌بار که سایت را باز کنید فایل‌ها خودکار منتقل می‌شوند.',gguide:'چگونه بگیرم؟ (یک‌بار، رایگان)',deploy:'استقرار',pwt:'رمز مدیر',pwd:'رمز را از داخل سایت (صفحهٔ پروفایل) هم می‌توانید عوض کنید. اگر فراموشش کردید از اینجا ریست کنید؛ همهٔ دستگاه‌ها هم خارج می‌شوند.',npw:'رمز جدید',chpw:'تغییر رمز',gt:'ورود به Google Drive',gd:'دوباره وارد شوید (مثلاً وقتی توکن منقضی شده). از Client ID/Secret بخش استقرار استفاده می‌کند.',reauth:'ورود به Google Drive',lt:'اجرا روی همین کامپیوتر',ld:'بدون Cloudflare. داده‌ها در یک پوشه (می‌تواند داخل پوشهٔ همگام‌شدهٔ Google Drive باشد) یا مستقیم در Google Drive ذخیره می‌شود.',lstore:'ذخیره‌ساز',ldir:'پوشه',lgn:'مشخصات گوگل از بخش استقرار خوانده می‌شود؛ یک‌بار وارد شوید:',lgbtn:'ورود گوگل (لوکال)',lport:'پورت',lpw:'رمز (اختیاری؛ خالی = بدون رمز، فقط همین دستگاه)',lstart:'شروع',lstop:'توقف',ght:'برای پروژه یک مخزن بسازید و push کنید (به GitHub CLI یعنی gh نیاز دارد).',grepo:'نام مخزن',gpub:'مخزن عمومی',gh:'ساخت و push',log:'گزارش عملیات',clr:'پاک‌کردن',lang:'English'}};
+let L=localStorage.getItem('al')||'en';
+function tr(){document.documentElement.lang=L;document.documentElement.dir=L==='fa'?'rtl':'ltr';document.querySelectorAll('[data-i]').forEach(e=>{const v=T[L][e.dataset.i];if(v)e.textContent=v});$('#lang').textContent=T[L].lang}
+$('#lang').onclick=()=>{L=L==='en'?'fa':'en';localStorage.setItem('al',L);tr();status()};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const TOKENV='__TOKEN__';
+const call=async(action,p)=>{const r=await fetch('/api/act',{method:'POST',headers:{'X-Admin':TOKENV,'Content-Type':'application/json'},body:JSON.stringify({action,p})});const j=await r.json();if(j.error)alert(j.error);return j};
+const v=id=>$('#'+id).value.trim();
+const dep=()=>({name:v('name'),password:$('#pw').value,storage:v('storage'),gid:v('gid'),gsec:$('#gsec').value,bucket:v('bucket'),ugid:v('ugid'),ugsec:$('#ugsec').value,bkey:$('#bkey').value,bfrom:v('bfrom')});
+let S={};
+async function status(){
+  S=await (await fetch('/api/status')).json();const st=S.state||{};
+  $('#first').classList.toggle('hide',!!st.name);
+  const chip=(t,c)=>`<span class="chip ${c||''}">${esc(t)}</span>`;
+  $('#st').innerHTML=[chip('Node '+S.node,'ok'),chip(S.wrangler?'Wrangler installed':'Wrangler: installed on first deploy',S.wrangler?'ok':''),
+    st.name?chip('Worker: '+st.name,'ok'):chip('Not deployed yet'),st.storage?chip('Storage: '+st.storage):'',
+    st.url?`<a class="chip" href="${esc(st.url)}" target="_blank" rel="noopener">${esc(st.url)} ↗</a>`:'',
+    S.local?chip('Local server running on :'+S.local.port,'ok'):chip('Local server stopped'),S.gdriveLocal?chip('Local Google sign-in: done','ok'):''].join('');
+  if(st.storage&&!$('#storage').dataset.set){$('#storage').dataset.set=1}
+  const sel=v('storage');$('#gbox').classList.toggle('hide',sel!=='gdrive');$('#bbox').classList.toggle('hide',sel!=='r2');
+  const ll=$('#llink');if(S.local){ll.href='http://127.0.0.1:'+S.local.port+'/';ll.classList.remove('hide')}else ll.classList.add('hide');
+  const busy=S.job&&!S.job.done;['deploy','chpw','reauth','gh','lg'].forEach(i=>$('#'+i).disabled=!!busy);$('#jst').textContent=busy?'… '+S.job.title:'';
+  $('#lstart').disabled=!!S.local;$('#lstop').disabled=!S.local;
+  const g=$('#lst').value==='gdrive';$('#ldirb').classList.toggle('hide',g);$('#lgb').classList.toggle('hide',!g);
+}
+$('#storage').onchange=status;$('#lst').onchange=status;
+$('#deploy').onclick=async()=>{await call('deploy',dep());status()};
+$('#chpw').onclick=async()=>{await call('password',{name:v('name'),password:$('#pw2').value});$('#pw2').value='';status()};
+$('#reauth').onclick=async()=>{await call('reauth',dep());status()};
+$('#gh').onclick=async()=>{await call('github',{repo:v('repo'),public:$('#pub').checked});status()};
+$('#lg').onclick=async()=>{await call('gdrive-local',dep());status()};
+$('#lstart').onclick=async()=>{await call('local-start',{storage:$('#lst').value==='gdrive'?'gdrive':'folder',dir:v('ldir'),port:+v('lport')||8787,password:$('#lpw').value});setTimeout(status,600)};
+$('#lstop').onclick=async()=>{await call('local-stop',{});setTimeout(status,600)};
+$('#clr').onclick=async()=>{await call('clear',{});next=0;$('#log').innerHTML=''};
+let next=0;
+async function poll(){
+  try{const j=await (await fetch('/api/log?from='+next)).json();if(j.next<next){next=0;$('#log').innerHTML=''}
+    if(j.lines.length){const p=$('#log'),bot=p.scrollTop+p.clientHeight>=p.scrollHeight-30;
+      p.insertAdjacentHTML('beforeend',j.lines.map(l=>`<div class="${l.k}">${esc(l.t).replace(/(https?:\/\/[^\s<]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>')}</div>`).join(''));
+      if(bot)p.scrollTop=p.scrollHeight;next=j.next;status()}}catch(e){}
+  setTimeout(poll,1000)}
+tr();status();poll();setInterval(status,4000);
+
+$('#pwshow').onclick=async()=>{const o=await (await fetch('/api/passwords')).json(),el=$('#pwout');
+  if(!el.classList.contains('hide')){el.classList.add('hide');return}
+  const L=[['worker','Cloudflare app / سایت'],['local','Local / لوکال']];
+  el.textContent=L.map(([k,n])=>n+': '+(o[k]?o[k].value+(o[k].at?'   ('+o[k].at.slice(0,16).replace('T',' ')+')':''):'— not saved / ذخیره نشده')).join('\n');el.classList.remove('hide')};
+const EYE='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>',
+ EYE_OFF='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>';
+document.querySelectorAll('input[type=password]').forEach(i=>{const w=document.createElement('span');w.style.cssText='position:relative;display:block';i.parentNode.insertBefore(w,i);w.appendChild(i);i.style.paddingInlineEnd='42px';i.style.width='100%';
+ const b=document.createElement('button');b.type='button';b.innerHTML=EYE;b.title='show / نمایش';b.setAttribute('aria-label','show password');b.style.cssText='position:absolute;inset-inline-end:6px;top:50%;transform:translateY(-50%);background:none;border:0;padding:6px;color:inherit;opacity:.7;cursor:pointer;display:flex';
+ b.onclick=()=>{const show=i.type==='password';i.type=show?'text':'password';b.innerHTML=show?EYE_OFF:EYE};w.appendChild(b)});
+</script></body></html>
