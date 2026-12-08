@@ -1,6 +1,6 @@
 // Service Worker: نصب‌پذیری PWA + نمایش پوستهٔ برنامه در حالت آفلاین.
 // دادهٔ کاربر (API) و صفحهٔ ورود هرگز کش نمی‌شوند.
-const V = 'aimsc-v12', SHELL = 'shell', STATIC = ['manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
+const V = 'aimsc-v13', SHELL = 'shell', STATIC = ['manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(STATIC).catch(() => { })).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {

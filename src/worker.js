@@ -81,7 +81,7 @@ function backends(env) {
   return { all, available, current };
 }
 
-const VERSION = 'v12 · accounts + admin panel';
+const VERSION = 'v1.0.0';
 const sec = { 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'same-origin', 'Cache-Control': 'no-store' };
 
 /* ---------- multi-user ----------
