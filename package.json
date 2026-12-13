@@ -1,6 +1,6 @@
 {
   "name": "ai-msc-qiau",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "AI_MSc_QIAU — دانشنامهٔ تعاملی ارشد هوش مصنوعی با یادداشت، گراف دانش و ذخیره‌سازی KV / R2 / Google Drive روی Cloudflare",
   "private": true,
   "license": "MIT",

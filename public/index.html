@@ -120,13 +120,42 @@ a.tg,.tag.tg{color:var(--c2);text-decoration:none}.tag.on{background:var(--bg2);
 .tag{display:inline-block;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:0 8px;font-size:.76rem;line-height:1.7}
 .kbbox{border-radius:16px}.thf input,.thf select{padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg)}
 .kbbar{gap:8px}.kbbar .nt{flex:1 1 100%;min-width:0}.kbbar select{width:auto;max-width:100%;flex:0 1 190px}.kbbar>.seg{flex:0 0 auto}.kbed textarea:focus{outline:2px solid var(--acc);outline-offset:0}.libm .muted{direction:ltr}
+
+/* خودآموزی و دستیار */
+.sfsub{margin:0 0 12px;flex-wrap:wrap}.sfsub a{padding:6px 12px;border-radius:9px;text-decoration:none;color:var(--fg);border:1px solid var(--line)}.sfsub a.on,.sfsub a:hover{background:var(--bg2);border-color:var(--acc);color:var(--fg)}
+.sftop{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:8px 0}.sfgrp{display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap}.sfinl{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+.sfb{border:1px solid var(--line);background:var(--bg2);color:var(--fg);padding:5px 12px;border-radius:999px;cursor:pointer;font:inherit;font-size:.88rem;text-decoration:none;line-height:1.6}.sfb.on{background:var(--acc);color:#fff;border-color:var(--acc)}.sfb:disabled{opacity:.6;cursor:default}
+.sfb.sfcc{border-color:color-mix(in srgb,var(--cc) 60%,transparent);opacity:.65}.sfb.sfcc.on{background:color-mix(in srgb,var(--cc) 24%,var(--card));color:var(--fg);opacity:1;font-weight:700}
+.sftop input:not([type=checkbox]),.sftop select,.sfed input:not([type=checkbox]),.sfin textarea{padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;font-size:.9rem}
+.sfsum{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:12px 0;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card)}.bad{color:var(--c4);font-weight:700}
+.sfdays{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:12px}
+.sfday{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:12px;scroll-margin-top:12px;min-width:0}.sfday.ok{border-color:var(--c2)}.sfday.over{border-color:var(--c4)}.sfday.today{box-shadow:0 0 0 2px color-mix(in srgb,var(--acc) 45%,transparent)}.sfday.dragover,.sfbl.dragover{outline:2px dashed var(--acc);outline-offset:2px}
+.sfdh{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}.sfdt{font-size:.8rem}.sfstep{display:inline-flex;align-items:center;gap:6px;flex-shrink:0}.sfstep button{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--fg);cursor:pointer;font-size:16px;line-height:1;padding:0}.sfstep b{min-width:62px;text-align:center;font-size:.82rem}
+.sfds{display:flex;justify-content:space-between;gap:8px;font-size:.8rem;margin:4px 0 6px}.sfempty{text-align:center;padding:12px 0;font-size:.82rem}
+.sft{display:flex;gap:8px;align-items:flex-start;flex-wrap:wrap;padding:6px;border-radius:8px;border:1px solid transparent;border-inline-start:3px solid var(--cc);cursor:grab;margin:3px 0}.sft:hover{border-color:var(--line);border-inline-start-color:var(--cc)}.sft.dragging{opacity:.4}.sft input[type=checkbox]{margin-top:6px;flex-shrink:0}.sftx{flex:1 1 120px;min-width:0;font-size:.88rem;line-height:1.7}.sft em{font-style:normal;font-size:.76rem;color:var(--muted);white-space:nowrap;margin-top:3px}.sft.done .sftx{text-decoration:line-through;color:var(--muted)}
+.sfmv{font-size:.76rem;color:var(--muted);display:inline-flex;align-items:center;gap:4px}.sfmv input{width:54px;font-size:.78rem;padding:2px 4px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg)}
+.sfl{display:inline-block;padding:0 7px;border-radius:6px;font-size:.72rem;font-weight:700;white-space:nowrap;color:var(--fg);background:color-mix(in srgb,var(--cc,var(--muted)) 20%,transparent);border:1px solid color-mix(in srgb,var(--cc,var(--muted)) 50%,transparent)}.sflg{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.sfbl{margin-top:12px;border:1px dashed var(--line);border-radius:12px;padding:12px;background:var(--card)}.sfbl summary{cursor:pointer}
+.sfscroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.sftl{display:grid;padding:8px;align-items:stretch}.sftlh{text-align:center;font-size:.72rem;color:var(--muted);padding:4px 0;cursor:pointer;border-radius:6px}.sftlh b{display:block;color:var(--fg);font-size:.8rem}.sftll{font-size:.75rem;display:flex;align-items:center;padding-inline-end:8px}.sftlc{min-height:36px;display:flex;align-items:center;justify-content:center;border-radius:4px}.sftlh.today,.sftlc.today{background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.sfload{display:block;position:relative;cursor:pointer;border-bottom:1px solid var(--line);margin-bottom:6px}.sfstack{position:absolute;left:8px;right:8px;bottom:20px;display:flex;flex-direction:column-reverse}.sfcap{position:absolute;left:2px;right:2px;border-top:2px dashed var(--muted)}.sflt{position:absolute;left:0;right:0;bottom:2px;text-align:center;font-size:.7rem}.sfload.over .sflt{color:var(--c4);font-weight:700}
+.sfbar{width:100%;height:30px;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;background:color-mix(in srgb,var(--cc) var(--k,40%),transparent);border:1px solid color-mix(in srgb,var(--cc) 60%,transparent);border-left:0;border-right:0;cursor:pointer;white-space:nowrap}.sfbar.bl{border-left:1px solid color-mix(in srgb,var(--cc) 60%,transparent);border-radius:8px 0 0 8px}.sfbar.br{border-right:1px solid color-mix(in srgb,var(--cc) 60%,transparent);border-radius:0 8px 8px 0}.sfbar.done{background:var(--cc);color:var(--bg)}
+.sfed{border-collapse:collapse;width:100%}.sfed th,.sfed td{padding:6px 8px;text-align:start;vertical-align:top;border-bottom:1px solid var(--line)}.sfed th{font-size:.78rem;color:var(--muted);white-space:nowrap}.sfed tr.sfpick td{background:color-mix(in srgb,var(--c2) 14%,transparent)}.sfed tfoot td{border-top:2px solid var(--line)}
+.sfrowt{display:flex;gap:6px;align-items:center}.sfrowt input{flex:1;min-width:160px}.sft_m{width:110px}.sfact{white-space:nowrap}.sfact button{border:1px solid var(--line);background:var(--bg2);color:var(--fg);border-radius:6px;min-width:26px;height:26px;cursor:pointer;margin:0 1px;padding:0 4px}
+.sfcard{min-width:0}
+#aiFab{position:fixed;inset-inline-start:16px;bottom:16px;z-index:40;width:52px;height:52px;border-radius:50%;border:0;background:var(--acc);color:#fff;font-size:24px;cursor:pointer;box-shadow:0 6px 20px #0004}#aiFab[hidden]{display:none}
+#aiDrawer{position:fixed;inset-inline-start:12px;bottom:76px;z-index:41;width:min(420px,calc(100vw - 24px));height:min(560px,calc(100vh - 100px));background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 36px #0005;display:flex;flex-direction:column;overflow:hidden}#aiDrawer[hidden]{display:none}.sfx{position:absolute;inset-inline-end:8px;top:8px;z-index:2;padding:2px 9px}
+.sfchat{display:flex;flex-direction:column;min-height:0;flex:1}.sfchat.full{min-height:60vh;max-height:78vh;border:1px solid var(--line);border-radius:14px;background:var(--card);flex:none}.sfchd{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 14px;border-bottom:1px solid var(--line)}#aiDrawer .sfchd{padding-inline-end:48px}
+.sfmsgs{flex:1;min-height:0;overflow-y:auto;padding:10px 12px;display:flex;flex-direction:column;gap:8px}.sfm{max-width:92%;padding:8px 12px;border-radius:12px;line-height:1.8;font-size:.92rem;overflow-wrap:anywhere}.sfm.u{align-self:flex-start;background:var(--acc);color:#fff}.sfm.a{align-self:flex-end;background:var(--bg2)}.sfm pre{background:var(--bg);padding:8px;border-radius:8px;overflow:auto;direction:ltr;text-align:left}.sfli{padding-inline-start:4px}.sfhint{padding:12px}
+.sfcrs{margin-top:8px;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--card)}.sfq{display:flex;gap:6px;flex-wrap:wrap;padding:6px 12px}.sfin{display:flex;gap:8px;padding:8px 12px 12px;align-items:flex-end}.sfin textarea{flex:1;resize:none;min-height:44px}
+@media(max-width:600px){#aiDrawer{inset-inline-start:8px;bottom:70px;height:calc(100vh - 90px)}}
 </style>
 </head>
 <body>
 <header class="top"><button id="burger" aria-label="منو">☰</button><b>دانشنامهٔ ارشد هوش مصنوعی</b><button id="theme" title="حالت تاریک/روشن">◐</button></header>
 <div class="layout">
-<nav id="menu"><a data-p="profile" href="#profile">👤 پروفایل</a><a data-p="home" href="#home">🏠 صفحهٔ اصلی</a><a data-p="edu" href="#tracks/t1">🎓 مسیر تحصیلی</a><a data-p="plan" href="#planner">🗓 برنامه‌ریزی</a><a data-p="lib" href="#study">📚 کتابخانه</a><a data-p="about" href="#about">ℹ️ درباره</a></nav>
-<div class="content"><div id="hubtabs"></div><main id="view"></main><p class="appver" dir="ltr" style="text-align:center;font-size:.75rem;opacity:.6;margin:24px 0 12px">v1.0.0</p></div>
+<nav id="menu"><a data-p="profile" href="#profile">👤 پروفایل</a><a data-p="home" href="#home">🏠 صفحهٔ اصلی</a><a data-p="edu" href="#tracks/t1">🎓 مسیر تحصیلی</a><a data-p="plan" href="#planner">🗓 برنامه‌ریزی</a><a data-p="self" href="#self">📖 خودآموزی</a><a data-p="lib" href="#study">📚 کتابخانه</a><a data-p="about" href="#about">ℹ️ درباره</a></nav>
+<div class="content"><div id="hubtabs"></div><main id="view"></main><p class="appver" dir="ltr" style="text-align:center;font-size:.75rem;opacity:.6;margin:24px 0 12px">v1.1.0</p></div>
 </div>
 <script>
 /* Minimal offline TeX -> MathML converter (works in Node and in the browser).
@@ -2824,7 +2853,7 @@ function nav() {
   HB.innerHTML = hub ? `<div class="hubt"><span class="hubn">${HUBS[hub][0]}</span><div class="tabs">${HUBS[hub][1].map(t => `<a href="${t[0]}" class="${t[2](page, arg) ? 'on' : ''}">${t[1]}</a>`).join('')}</div></div>` : '';
   $$('#menu a').forEach(a => a.classList.toggle('on', a.dataset.p === (hub || page)));
   document.body.classList.remove('menu-open');
-  ({ home: pHome, courses: pCourses, course: pCourse, tracks: pTracks, weekly: pWeekly, progress: pProgress, about: pAbout, chart: pChart, paths: pPaths, thesis: pThesis, papers: pPapers, faculty: pFaculty, setup: pSetup, study: KB.pageStudy, profile: KB.pageProfile, kb: KB.pageKb, planner: KB.pagePlanner, graph: KB.pageGraph, storage: KB.pageStorage }[page] || pHome)(arg);
+  ({ home: pHome, courses: pCourses, course: pCourse, tracks: pTracks, weekly: pWeekly, progress: pProgress, about: pAbout, chart: pChart, paths: pPaths, thesis: pThesis, papers: pPapers, faculty: pFaculty, setup: pSetup, study: KB.pageStudy, profile: KB.pageProfile, kb: KB.pageKb, planner: KB.pagePlanner, self: SELF.page, graph: KB.pageGraph, storage: KB.pageStorage }[page] || pHome)(arg);
   window.scrollTo(0, 0);
 }
 addEventListener('hashchange', nav);
@@ -3793,13 +3822,13 @@ const KB = (() => {
 
   /* ===== پروفایل ===== */
   const isUp = p => (/^(courses|library)\//.test(p) && !/\/sessions\.json$/.test(p)) || p.startsWith('notes/_attachments/');
-  const isData = p => (/^notes\//.test(p) && !p.startsWith('notes/_attachments/')) || /^courses\/[^/]+\/sessions\.json$/.test(p) || /^state\/(planner|thesis|progress|migrated)\.json$/.test(p) || p === 'meta/files.json';
+  const isData = p => (/^notes\//.test(p) && !p.startsWith('notes/_attachments/')) || /^courses\/[^/]+\/sessions\.json$/.test(p) || /^state\/(planner|thesis|progress|migrated|selfstudy)\.json$/.test(p) || p === 'meta/files.json';
   async function wipeFiles(match) {
     await ready; let n = 0; try { FILES = await fs.list(); } catch (e) { }
     for (const f of FILES.filter(f => match(f.path))) { try { await fs.remove(f.path); n++; } catch (e) { } }
     await refresh(); return n;
   }
-  async function resetData() { clearTimeout(stT); clearTimeout(thT); clearTimeout(plT); const n = await wipeFiles(isData); PROG = { status: {}, chapters: {} }; try { store.set(KEY, PROG); } catch (e) { } return n; }
+  async function resetData() { try { if (typeof SELF !== 'undefined') SELF.reset(); } catch (e) { } clearTimeout(stT); clearTimeout(thT); clearTimeout(plT); const n = await wipeFiles(isData); PROG = { status: {}, chapters: {} }; try { store.set(KEY, PROG); } catch (e) { } return n; }
   async function deleteUploads() { return wipeFiles(isUp); }
   async function pageProfile() {
     view.innerHTML = '<p class="muted">در حال بارگذاری…</p>'; await ready;
@@ -4303,8 +4332,544 @@ const KB = (() => {
   }
   document.addEventListener('visibilitychange', () => { if (!document.hidden) resync(); }); addEventListener('focus', resync);
   setInterval(() => { if (!document.hidden) resync(); }, 45000);
-  return { pageKb, pageGraph, pageStorage, mountCourse, pagePlanner, pageStudy, pageProfile, ready, stateGet, statePut };
+  const jT = {};
+  async function jget(path, def) { await ready; if (!fs) return def; try { return JSON.parse(await (await fs.read(path)).text()); } catch (e) { return def; } }
+  function jput(path, obj) { clearTimeout(jT[path]); jT[path] = setTimeout(async () => { await ready; if (fs) try { await putFile(path, new Blob([JSON.stringify(obj)], { type: 'application/json' })); } catch (e) { } }, 500); }
+  return { pageKb, pageGraph, pageStorage, mountCourse, pagePlanner, pageStudy, pageProfile, ready, stateGet, statePut, jget, jput };
 })();
+
+/* ======================= خودآموزی: برنامه‌ریز، دوره‌ها، دستیار ======================= */
+const SELF = (() => {
+  const LS = 'aimsc-self-v1', FILE = 'state/selfstudy.json', MAXD = 200, CHUNK = 60;
+  /* ---- داده‌های اولیه (فقط اینجا ویرایش شود): هر هفته = [عنوان، دقیقهٔ درس، دقیقهٔ تمرین، نام تمرین‌ها، توضیح همپوشانی] ---- */
+  const SEED_SRC = [
+    { lane:"dl1", unit:"W", weeks:[
+      ["Introduction to Deep Learning", 120, 0, ""],
+      ["Neural Networks Basics", 240, 240, "Logistic Regression with a Neural Network Mindset; Python Basics with Numpy"],
+      ["Shallow Neural Networks", 180, 180, "Planar Data Classification with One Hidden Layer"],
+      ["Deep Neural Networks", 180, 360, "Building your Deep Neural Network: Step by Step; Deep Neural Network - Application"] ] },
+    { lane:"dl2", unit:"W", weeks:[
+      ["Practical Aspects of Deep Learning", 191, 540, "Initialization; Regularization; Gradient Checking"],
+      ["Optimization Algorithms", 145, 180, "Optimization Methods"],
+      ["Hyperparameter Tuning, Batch Normalization and Programming Frameworks", 179, 180, "TensorFlow Introduction"] ] },
+    { lane:"dl4", unit:"W", weeks:[
+      ["Foundations of Convolutional Neural Networks", 201, 360, "Convolutional Model, Step by Step; Convolution Model Application"],
+      ["Deep Convolutional Models: Case Studies", 180, 360, "Residual Networks; Transfer Learning with MobileNet"],
+      ["Object Detection", 173, 360, "Car detection with YOLO; Image Segmentation with U-Net"],
+      ["Special Applications: Face Recognition and Neural Style Transfer", 150, 360, "Face Recognition; Art Generation with Neural Style Transfer"] ] },
+    { lane:"cv", unit:"S", lecLabel:"video", progLabel:"code along (my estimate)", weeks:[
+      ["Course Overview and Introduction", 23, 23, ""],
+      ["NumPy and Image Basics", 47, 47, ""],
+      ["Image Basics with OpenCV", 92, 92, ""],
+      ["Image Processing", 156, 156, ""],
+      ["Video Basics with Python and OpenCV", 46, 46, ""],
+      ["Object Detection with OpenCV and Python", 186, 186, ""],
+      ["Object Tracking", 70, 70, ""],
+      ["Deep Learning for Computer Vision", 183, 183, ""],
+      ["Capstone Project", 41, 41, ""] ] },
+    { lane:"dl5", unit:"W", weeks:[
+      ["Recurrent Neural Networks", 170, 550, "Building your Recurrent Neural Network - Step by Step; Dinosaur Island - Character-Level Language Modeling; Jazz Improvisation with LSTM", "overlaps NLP Course 3, W1-W2"],
+      ["Natural Language Processing and Word Embeddings", 155, 385, "Operations on Word Vectors - Debiasing; Emojify", "overlaps NLP Course 2, W4"],
+      ["Sequence Models and Attention Mechanism", 155, 385, "Neural Machine Translation; Trigger Word Detection", "overlaps NLP Course 4, W1"],
+      ["Transformer Network", 95, 385, "Transformers Architecture with TensorFlow", "overlaps NLP Course 4, W2"] ] },
+    { lane:"nlp1", unit:"W", weeks:[
+      ["Sentiment Analysis with Logistic Regression", 420, 180, "Logistic Regression"],
+      ["Sentiment Analysis with Naive Bayes", 240, 180, "Naive Bayes"],
+      ["Vector Space Models", 300, 180, "Vector Space Models"],
+      ["Machine Translation and Document Search", 300, 180, "Word Translation"] ] },
+    { lane:"nlp2", unit:"W", weeks:[
+      ["Autocorrect", 240, 180, "Autocorrect"],
+      ["Part of Speech Tagging and Hidden Markov Models", 180, 180, "Part of Speech Tagging"],
+      ["Autocomplete and Language Models", 360, 180, "Autocomplete"],
+      ["Word Embeddings with Neural Networks", 360, 180, "Word Embeddings", "overlaps DL Course 5, W2"] ] },
+    { lane:"nlp3", unit:"W", weeks:[
+      ["Recurrent Neural Networks for Language Modeling", 240, 360, "Deep N-grams; Sentiment with Deep Neural Networks", "overlaps DL Course 5, W1"],
+      ["LSTMs and Named Entity Recognition", 120, 180, "Named Entity Recognition (NER)", "overlaps DL Course 5, W1"],
+      ["Siamese Networks", 180, 180, "Question Duplicates"] ] },
+    { lane:"nlp4", unit:"W", weeks:[
+      ["Neural Machine Translation", 240, 180, "NMT with Attention (TensorFlow)", "overlaps DL Course 5, W3"],
+      ["Text Summarization", 300, 180, "Transformer Summarizer", "overlaps DL Course 5, W4"],
+      ["Question Answering", 480, 180, "Question Answering"] ] },
+    { lane:"rev", unit:"", lecLabel:"", progLabel:"", weeks:[
+      ["Review: reread your notes and write a one-page summary per subject", 60, 0, ""],
+      ["Review: redo the programming assignment you found hardest", 0, 60, ""] ] }
+  ];
+  const RES_SRC = [
+    ["Machine Learning","Course","Your pick","Machine Learning Specialization","Andrew Ng","https://www.coursera.org/specializations/machine-learning-introduction","Free audit / paid certificate",5,"Clear",
+     "Beginner friendly. Intuitive explanations. Python labs.","Light on theory. Neural networks only briefly. Graded work needs paid access or aid.","Top community pick for the ML foundation. Start here."],
+    ["Machine Learning","Course","Suggested","StatQuest","Josh Starmer","https://statquest.org","Free (YouTube)",4,"Clear",
+     "Very clear intuition. Short videos.","Not a full course. No assignments.","Use when a concept is confusing."],
+    ["Machine Learning","Book","Suggested","An Introduction to Statistical Learning (ISL)","James, Witten, Hastie, Tibshirani","https://www.statlearning.com","Free online",5,"Text",
+     "Clear and friendly. Free. Good exercises.","Original labs are in R (a Python edition exists).","Easiest solid ML textbook."],
+    ["Machine Learning","Book","Suggested","Hands-On Machine Learning with Scikit-Learn, Keras and TensorFlow (check for a newer edition)","Aurelien Geron","","Paid",4,"Text",
+     "Practical code-first approach. Covers ML and deep learning.","Paid. Very long. Edition and framework may be dated.","Good for projects and assignments."],
+    ["Machine Learning","Book","Suggested","Pattern Recognition and Machine Learning","Christopher Bishop","https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/","Free PDF from the publisher page (check)",4,"Text",
+     "Deep probabilistic foundation. Respected reference.","Dense and math heavy. From 2006.","Use after the basics, not as a first book."],
+    ["Deep Learning","Course","Suggested","Neural Networks (3Blue1Brown)","Grant Sanderson","https://www.3blue1brown.com/topics/neural-networks","Free",5,"Clear",
+     "Best visual intuition. Short.","No coding. Limited depth.","Watch before the longer courses."],
+    ["Deep Learning","Course","Suggested","Neural Networks: Zero to Hero","Andrej Karpathy","https://karpathy.ai/zero-to-hero.html","Free (YouTube)",5,"Clear, light accent",
+     "Builds everything from scratch. Deep understanding. Teaches PyTorch.","Long. Needs Python and calculus. Slow pace.","Backprop, attention and GPT from scratch."],
+    ["Deep Learning","Course","Your pick","Deep Learning Specialization","Andrew Ng","https://www.coursera.org/specializations/deep-learning","Free audit / paid certificate",4,"Clear",
+     "Structured theory. Covers CNNs, RNNs and transformers.","Assignments use older TensorFlow. Slower pace. Certificate costs money.","Pair with Karpathy to learn PyTorch."],
+    ["Deep Learning","Course","Suggested","Practical Deep Learning for Coders","Jeremy Howard (fast.ai)","https://course.fast.ai","Free",4,"Clear",
+     "Free. Top-down, fast results. Practical.","Less theory. Library-specific habits.","Good after the theory courses."],
+    ["Deep Learning","Course","Suggested","MIT 6.S191","MIT team","http://introtodeeplearning.com","Free",3,"Clear",
+     "Short and current. Good overview.","Shallow. Fast paced.","Refresher or overview."],
+    ["Deep Learning","Book","Suggested","Neural Networks and Deep Learning","Michael Nielsen","http://neuralnetworksanddeeplearning.com","Free online",4,"Text",
+     "Short and very clear. Free.","Basics only. Not updated for modern architectures.","Great first read on backprop."],
+    ["Deep Learning","Book","Suggested","Dive into Deep Learning","Zhang, Lipton, Li, Smola","https://d2l.ai","Free online",4,"Text",
+     "Free. Runnable code. Exercises.","Long. Some parts are dense.","Good code companion to any course."],
+    ["Deep Learning","Book","Suggested","Understanding Deep Learning","Simon Prince","https://udlbook.github.io/udlbook/","Free online",4,"Text",
+     "Modern topics. Clear figures. Free.","Less code.","Good for transformers and diffusion theory."],
+    ["Deep Learning","Book","Suggested","Deep Learning","Goodfellow, Bengio, Courville","https://www.deeplearningbook.org","Free online",3,"Text",
+     "Classic reference. Free.","Dense. Dated (2016). Hard as a first read.","Use as a reference."],
+    ["NLP","Course","Your pick","NLP Specialization","DeepLearning.AI","https://www.coursera.org/specializations/natural-language-processing","Free audit / paid certificate",3,"Verify",
+     "Classical methods to transformers. Structured.","Older content. Less LLM coverage. Accents (verify).","Add the Hugging Face course afterward."],
+    ["NLP","Course","Suggested","Stanford CS224N","Chris Manning","https://web.stanford.edu/class/cs224n/","Free (YouTube)",5,"Clear",
+     "Gold standard. Current LLM content.","Demanding. Needs deep learning and math first. Assignments take time.","Take after Deep Learning."],
+    ["NLP","Course","Suggested","Hugging Face LLM / NLP Course","Hugging Face team","https://huggingface.co/learn/llm-course","Free",5,"Text-based",
+     "Free. Practical. Current transformers and fine-tuning.","Library-focused. Light on theory.","Community favorite for practice."],
+    ["NLP","Book","Suggested","Speech and Language Processing","Jurafsky and Martin","https://web.stanford.edu/~jurafsky/slp3/","Free draft online",5,"Text",
+     "Standard NLP textbook. Free. Includes LLM chapters.","Long. Draft changes over time.","Use alongside lectures."],
+    ["NLP","Book","Suggested","Natural Language Processing with Transformers","Tunstall, von Werra, Wolf","","Paid",4,"Text",
+     "Practical Hugging Face code. Clear projects.","Paid. Tied to library versions.","Good for projects."],
+    ["Image Processing","Course","Your pick","Python for Computer Vision with OpenCV and Deep Learning","Jose Portilla","https://www.udemy.com/course/python-for-computer-vision-with-opencv-and-deep-learning/","Paid (Udemy)",4,"Clear",
+     "Hands-on OpenCV. Clear speaker. Cheap on sale.","Light on theory (Fourier, morphology math). Udemy quality varies.","Pair with Radke and the textbook for exams."],
+    ["Image Processing","Course","Suggested","Intro to Digital Image Processing","Rich Radke (RPI)","https://sites.ecse.rpi.edu/~rjradke/improccourse.html","Free (YouTube)",4,"Verify",
+     "Free. Matches the standard textbook. Full semester.","2015 recording. I have not verified the accent.","Best classical theory option found."],
+    ["Image Processing","Course","Suggested","Deep Learning for Computer Vision (EECS 498)","Justin Johnson (Michigan)","https://web.eecs.umich.edu/~justincj/teaching/eecs498/FA2019/schedule.html","Free (YouTube)",5,"Clear",
+     "Excellent lectures and assignments. Modern topics.","Deep learning side, not classical image processing. Needs prerequisites.","Take after Deep Learning."],
+    ["Image Processing","Course","Suggested","Stanford CS231n","Fei-Fei Li and team","https://cs231n.stanford.edu","Free",4,"Clear",
+     "Famous and rigorous.","Public lecture videos are older. Some content dated.","Alternative to Michigan's course."],
+    ["Image Processing","Course","Suggested","Fundamentals of Digital Image and Video Processing","Aggelos Katsaggelos (Northwestern)","https://www.coursera.org/learn/digital","Free audit / paid certificate",3,"Verify (non-native accent)",
+     "Broad classical coverage. Well rated (4.6).","Non-native accent may be hard. Older course.","Preview before enrolling."],
+    ["Image Processing","Book","Suggested","Digital Image Processing","Gonzalez and Woods","","Paid (buy or borrow)",5,"Text",
+     "Standard university textbook. Many exercises.","Expensive. Dry and math heavy.","Check whether your syllabus lists it."],
+    ["Image Processing","Book","Suggested","Computer Vision: Algorithms and Applications","Richard Szeliski","https://szeliski.org/Book/","Free online",4,"Text",
+     "Free. Comprehensive. Covers modern topics.","Dense. Vision-focused, not pure image processing.","Reference for classical vision topics."],
+    ["Image Processing","Book","Suggested","Fundamentals of Digital Image Processing","Anil K. Jain","","Paid (hard to find)",3,"Text",
+     "Classic alternative used in some courses.","Older. Hard to find. I have not verified the edition.","Only if your syllabus uses it."]
+  ];
+  const SEED_META = {
+    dl1: ['DL 1', 'Deep Learning', 'https://www.coursera.org/learn/neural-networks-deep-learning', 'Deep Learning Specialization, Course 1: Neural Networks and Deep Learning'],
+    dl2: ['DL 2', 'Deep Learning', 'https://www.coursera.org/learn/deep-neural-network', 'Deep Learning Specialization, Course 2: Improving Deep Neural Networks'],
+    dl4: ['DL 4', 'Deep Learning', 'https://www.coursera.org/learn/convolutional-neural-networks', 'Deep Learning Specialization, Course 4: Convolutional Neural Networks'],
+    dl5: ['DL 5', 'Deep Learning', 'https://www.coursera.org/learn/nlp-sequence-models', 'Deep Learning Specialization, Course 5: Sequence Models'],
+    cv: ['OpenCV', 'Image Processing', 'https://www.udemy.com/course/python-for-computer-vision-with-opencv-and-deep-learning/', 'Python for Computer Vision with OpenCV and Deep Learning (Portilla)'],
+    nlp1: ['NLP 1', 'NLP', 'https://www.coursera.org/learn/classification-vector-spaces-in-nlp', 'NLP Specialization, Course 1: Classification and Vector Spaces'],
+    nlp2: ['NLP 2', 'NLP', 'https://www.coursera.org/learn/probabilistic-models-in-nlp', 'NLP Specialization, Course 2: Probabilistic Models'],
+    nlp3: ['NLP 3', 'NLP', 'https://www.coursera.org/learn/sequence-models-in-nlp', 'NLP Specialization, Course 3: Sequence Models'],
+    nlp4: ['NLP 4', 'NLP', 'https://www.coursera.org/learn/attention-models-in-nlp', 'NLP Specialization, Course 4: Attention Models'],
+    rev: ['مرور', 'Review', '', 'مرور و جمع‌بندی']
+  };
+  const rid = () => Math.random().toString(36).slice(2, 8);
+  const nd = s => String(s).replace(/[۰-۹]/g, d => '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+  /* ---- زمان: «1h 30m»، «90»، «۱:۳۰»، «۲ ساعت و ۱۰ دقیقه» → دقیقه (null اگر نامعتبر) ---- */
+  function parseTime(s) {
+    s = nd(s).trim().toLowerCase().replace(/٫|،|,/g, '.'); if (!s) return null;
+    let m = s.match(/^(\d+):(\d{1,2})$/); if (m) return +m[1] * 60 + +m[2];
+    if (/^\d+(\.\d+)?$/.test(s)) return Math.round(+s);
+    let t = 0, rest = s.replace(/(\d+(?:\.\d+)?)\s*(hours?|hrs?|h|ساعت|min(?:ute)?s?|m|دقیقه)/g, (x, n, u) => { t += +n * (/^(h|ساعت)/.test(u) ? 60 : 1); return ' '; });
+    if (rest.replace(/[\s,و]|and/g, '') !== '') return null;
+    return s === rest ? null : Math.round(t);
+  }
+  const fmt = m => { m = Math.round(m); const h = Math.floor(m / 60), r = m % 60; return h && r ? `${fa(h)}س ${fa(r)}د` : h ? `${fa(h)}س` : `${fa(r)}د`; };
+  const fmtL = m => { m = Math.round(m); const h = Math.floor(m / 60), r = m % 60; return h && r ? `${fa(h)} ساعت و ${fa(r)} دقیقه` : h ? `${fa(h)} ساعت` : `${fa(r)} دقیقه`; };
+  const fmtIn = m => { m = Math.round(m); const h = Math.floor(m / 60), r = m % 60; return h && r ? `${h}h ${r}m` : h ? `${h}h` : `${r}m`; };
+  const fmtH = h => fa(h % 1 ? h.toFixed(1) : String(h)) + ' ساعت';
+  /* ---- ساختار: رديف‌های تخت {id,d,t,m,p}؛ سطر برگ است اگر سطر بعدی عمیق‌تر نباشد ---- */
+  const isLeaf = (rows, i) => !(rows[i + 1] && rows[i + 1].d > rows[i].d);
+  function totalOf(rows, i) { let s = 0; const d = rows[i].d; if (isLeaf(rows, i)) return rows[i].m || 0; for (let j = i + 1; j < rows.length && rows[j].d > d; j++) if (isLeaf(rows, j)) s += rows[j].m || 0; return s; }
+  const courseTotal = (c, extra) => c.rows.reduce((a, r, i) => a + (isLeaf(c.rows, i) && (extra || !r.p) ? r.m || 0 : 0), 0);
+  function leavesOf(c) {
+    const out = [], stack = [];
+    c.rows.forEach((r, i) => { stack.length = r.d; stack[r.d] = r.t; if (isLeaf(c.rows, i)) out.push({ id: r.id, path: stack.slice(0, r.d + 1).join(' › '), m: r.m || 0, p: !!r.p }); });
+    return out;
+  }
+  /* ---- تحلیل متن/Markdown به سطرها ---- */
+  function parseOutline(text, old) {
+    const rows = [], errs = [], warns = []; let base = 0, unit = 0;
+    const oldBy = {}; (old || []).forEach(r => { oldBy[r.d + '|' + r.t] = r.id; });
+    let hasH = false;
+    nd(String(text)).split('\n').forEach((raw, ln) => {
+      if (!raw.trim() || /^\s*(```|---\s*$)/.test(raw)) return;
+      let line = raw.replace(/\t/g, '  '), d; const m = line.match(/^\s*(#{1,6})\s+(.*)$/);
+      if (m) { hasH = true; base = m[1].length - 1; d = base; line = m[2]; }
+      else { const ind = line.match(/^ */)[0].length; if (ind && !unit) unit = ind; d = (unit ? Math.floor(ind / unit) : 0) + (hasH ? base + 1 : 0); line = line.trim().replace(/^[-*•]\s+|^\d+[.)]\s+/, ''); }
+      let min = null, title = line;
+      const bar = line.lastIndexOf('|');
+      if (bar >= 0) { const t = line.slice(bar + 1).trim(); title = line.slice(0, bar).trim(); if (t) { min = parseTime(t); if (min === null) { errs.push(`خط ${ln + 1}: زمان «${t}» قابل‌فهم نیست`); min = 0; } } }
+      else { const mm = line.match(/^(.*?)\s*(?:[\-–—:]|\()\s*([\d.:]+\s*(?:h|hr|hrs|hours?|m|min|mins|minutes?|ساعت|دقیقه)?(?:\s*(?:و|and)?\s*[\d.]+\s*(?:m|min|minutes?|دقیقه))?)\s*\)?\s*$/i); if (mm && parseTime(mm[2]) !== null && /[a-z؀-ۿ:]|^\d+$/i.test(mm[2])) { title = mm[1].trim(); min = parseTime(mm[2]); } }
+      let p = false; const pm = title.match(/^\s*(\[(?:practice|تمرین|عملی)\]|\(P\))\s*/i); if (pm) { p = true; title = title.slice(pm[0].length); }
+      title = title.replace(/\*\*/g, '').trim(); if (!title) return;
+      const prev = rows[rows.length - 1]; if (prev && d > prev.d + 1) d = prev.d + 1; if (!prev) d = 0; if (d < 0) d = 0;
+      rows.push({ id: oldBy[d + '|' + title] || rid(), d, t: title, m: min, p, ln: ln + 1 });
+    });
+    rows.forEach((r, i) => { if (isLeaf(rows, i)) { if (r.m === null) { warns.push(`«${r.t}» زمان ندارد (۰ حساب شد)`); r.m = 0; } } else if (r.m) warns.push(`زمان «${r.t}» نادیده گرفته شد؛ مجموع زیرمجموعه‌ها حساب می‌شود`); if (!isLeaf(rows, i)) r.m = 0; delete r.ln; });
+    return { rows, errs, warns };
+  }
+  function outlineText(rows) { return rows.map((r, i) => '  '.repeat(r.d) + (r.p ? '[practice] ' : '') + r.t + ' | ' + (isLeaf(rows, i) ? fmtIn(r.m || 0) : '')).join('\n'); }
+  /* ---- دوره‌های اولیه از داده‌ی SEED_SRC ---- */
+  function seedCourses() {
+    const L = { lec: 'ویدیوها و آزمون', prog: 'برنامه‌نویسی', vid: 'ویدیو', code: 'کدنویسی همراه (برآورد)' };
+    return SEED_SRC.map(c => {
+      const meta = SEED_META[c.lane] || [c.lane, 'Other', '', c.lane]; const rows = [];
+      c.weeks.forEach((w, wi) => {
+        const [title, lec, prog, names, ov] = w, pre = c.unit ? c.unit + (wi + 1) + ' — ' : '';
+        rows.push({ id: rid(), d: 0, t: pre + title + (ov ? ` [هم‌پوشانی با ${ov.replace(/^overlaps /, '')}]` : ''), m: 0, p: false });
+        if (lec) rows.push({ id: rid(), d: 1, t: c.lane === 'cv' ? L.vid : c.lane === 'rev' && !prog ? 'مرور' : L.lec, m: lec, p: false });
+        if (prog) rows.push({ id: rid(), d: 1, t: c.lane === 'cv' ? L.code : c.lane === 'rev' ? 'تمرین دوباره' : L.prog + (names ? ': ' + names : ''), m: prog, p: true });
+      });
+      return { id: c.lane, title: meta[3], short: meta[0], subject: meta[1], url: meta[2], off: false, perDay: 0, rows };
+    });
+  }
+  /* ---- حالت برنامه ---- */
+  const todayISO = () => iso(new Date());
+  const iso = dt => dt.getFullYear() + '-' + String(dt.getMonth() + 1).padStart(2, '0') + '-' + String(dt.getDate()).padStart(2, '0');
+  let S = null, TASKS = [], TMAP = {}, saveT = 0, loadP = null;
+  function blank() { return { v: 1, updated: 0, start: todayISO(), cal: 'persian', hours: Array(10).fill(2), place: {}, done: {}, inc: false, courses: seedCourses() }; }
+  function rebuild() {
+    TASKS = []; TMAP = {};
+    S.courses.forEach(c => leavesOf(c).forEach(l => {
+      if (l.m <= 0) return; const n = Math.max(1, Math.ceil(l.m / CHUNK)), base = Math.floor(l.m / n);
+      for (let k = 0; k < n; k++) { const t = { id: l.id + '.' + k, cid: c.id, text: l.path + (n > 1 ? ` (${fa(k + 1)}/${fa(n)})` : ''), min: k === n - 1 ? l.m - base * (n - 1) : base, extra: l.p }; TASKS.push(t); TMAP[t.id] = t; }
+    }));
+    Object.keys(S.place).forEach(k => { if (!TMAP[k]) { delete S.place[k]; delete S.done[k]; } });
+    TASKS.forEach(t => { if (typeof S.place[t.id] !== 'number') S.place[t.id] = -1; });
+    S.hours = S.hours.slice(0, MAXD).map(h => Math.max(0, Math.min(8, Math.round((+h || 0) * 2) / 2))); if (!S.hours.length) S.hours = [2];
+    TASKS.forEach(t => { if (S.place[t.id] >= S.hours.length) S.place[t.id] = -1; });
+  }
+  const courseOf = id => S.courses.find(c => c.id === id);
+  function autoFit() {
+    const N0 = S.hours.length, used = Array(N0).fill(0);
+    TASKS.forEach(t => { const p = S.place[t.id]; if (S.done[t.id] && p >= 0 && p < N0) used[p] += t.min; });
+    const q = {}; S.courses.forEach(c => { q[c.id] = []; });
+    TASKS.forEach(t => { if (S.done[t.id]) return; const c = courseOf(t.cid); if (c && !c.off && (!t.extra || S.inc)) q[t.cid].push(t); else S.place[t.id] = -1; });
+    const per = S.courses.filter(c => c.perDay > 0 && !c.off), seq = S.courses.filter(c => !(c.perDay > 0) && !c.off);
+    const left = () => S.courses.some(c => q[c.id].length);
+    for (let d = 0; left(); d++) {
+      if (d >= S.hours.length) { if (S.hours.length >= MAXD) break; S.hours.push(2); used.push(0); }
+      const cap = S.hours[d] * 60; if (cap <= 0) continue;
+      for (const c of per) { const quota = c.perDay * 60; let u = 0; while (q[c.id].length) { const t = q[c.id][0]; if ((used[d] + t.min > cap && used[d] > 0) || (u + t.min > quota && u > 0)) break; S.place[t.id] = d; used[d] += t.min; u += t.min; q[c.id].shift(); } }
+      outer: for (const c of seq) { while (q[c.id].length) { const t = q[c.id][0]; if (used[d] + t.min > cap && used[d] > 0) break outer; S.place[t.id] = d; used[d] += t.min; q[c.id].shift(); } }
+    }
+    S.courses.forEach(c => q[c.id].forEach(t => { S.place[t.id] = -1; }));
+    while (S.hours.length > 1 && !TASKS.some(t => S.place[t.id] === S.hours.length - 1)) S.hours.pop();
+  }
+  function save() {
+    S.updated = Date.now(); try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) { }
+    clearTimeout(saveT); saveT = setTimeout(() => { if (typeof KB !== 'undefined') KB.jput(FILE, S); }, 600);
+  }
+  function load() {
+    if (S) return Promise.resolve(S);
+    return loadP || (loadP = (async () => {
+      let a = null, b = null; try { a = JSON.parse(localStorage.getItem(LS) || 'null'); } catch (e) { }
+      try { b = await KB.jget(FILE, null); } catch (e) { }
+      const pick = [a, b].filter(x => x && Array.isArray(x.courses)).sort((x, y) => (y.updated || 0) - (x.updated || 0))[0];
+      S = Object.assign(blank(), pick || {}); if (!pick) { rebuild(); autoFit(); } else rebuild();
+      if (!Array.isArray(S.courses)) S.courses = seedCourses();
+      return S;
+    })());
+  }
+  function reset() { clearTimeout(saveT); S = null; loadP = null; try { localStorage.removeItem(LS); localStorage.removeItem('aimsc-chat-v1'); } catch (e) { } CHAT.length = 0; }
+  const commit = (fit) => { if (fit) autoFit(); rebuild(); save(); };
+  /* ---- تقویم جلالی ---- */
+  const PM = ['فروردین', 'اردیبهشت', 'خرداد', 'تیر', 'مرداد', 'شهریور', 'مهر', 'آبان', 'آذر', 'دی', 'بهمن', 'اسفند'];
+  const jFmt = new Intl.DateTimeFormat('en-u-ca-persian-nu-latn', { year: 'numeric', month: 'numeric', day: 'numeric' });
+  function jParts(dt) { const o = {}; jFmt.formatToParts(dt).forEach(p => { if (p.type === 'year' || p.type === 'relatedYear') o.y = +p.value; else if (p.type === 'month') o.m = +p.value; else if (p.type === 'day') o.d = +p.value; }); return o; }
+  function jToG(y, m, d) { for (let k = 0; k < 400; k++) { const dt = new Date(y + 621, 2, 1 + k), p = jParts(dt); if (p.y === y && p.m === m && p.d === d) return dt; } return null; }
+  const jLen = (y, m) => m <= 6 ? 31 : m <= 11 ? 30 : (jToG(y, 12, 30) ? 30 : 29);
+  const dayDate = i => { const [y, m, d] = S.start.split('-').map(Number); return new Date(y, m - 1, d + i); };
+  const loc = () => S.cal === 'persian' ? 'fa-IR-u-ca-persian' : 'en-US';
+  const dLong = i => dayDate(i).toLocaleDateString(loc(), { weekday: 'short', month: 'short', day: 'numeric' });
+  const dShort = i => dayDate(i).toLocaleDateString(loc(), { month: 'short', day: 'numeric' });
+  const colorOf = key => { let h = 0; for (const ch of String(key)) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return 'var(' + ['--c1', '--c2', '--c3', '--c5', '--c6', '--c4'][h % 6] + ')'; };
+  const colC = cid => { const c = courseOf(cid); return colorOf(c ? c.subject : cid); };
+  const tasksOn = i => TASKS.filter(t => S.place[t.id] === i);
+  const sum = l => l.reduce((a, t) => a + t.min, 0);
+  const tab = a => `<div class="tabs sfsub">${[['', 'برنامهٔ روزانه'], ['timeline', 'خط زمانی'], ['courses', 'دوره‌های من'], ['res', 'منابع و کتاب‌ها'], ['ai', '🤖 دستیار']].map(([k, n]) => `<a href="#self${k ? '/' + k : ''}" class="${(a || '') === k || (k === 'courses' && a === 'edit') ? 'on' : ''}">${n}</a>`).join('')}</div>`;
+  let blOpen = false;
+
+  function taskHTML(t) {
+    const p = S.place[t.id], done = !!S.done[t.id], c = courseOf(t.cid);
+    return `<div class="sft${done ? ' done' : ''}" draggable="true" data-id="${t.id}" style="--cc:${colC(t.cid)}">
+      ${p >= 0 ? `<input type="checkbox" data-done="${t.id}"${done ? ' checked' : ''} aria-label="انجام شد">` : ''}
+      <div class="sftx"><span class="sfl">${esc(c ? c.short || c.title : '')}</span> ${t.extra ? '<span class="muted">(تمرین)</span> ' : ''}<bdi>${esc(t.text)}</bdi></div>
+      <em>${fa(t.min)} دقیقه</em>
+      <label class="sfmv" title="شمارهٔ روز؛ ۰ = پشت‌صحنه">روز <input type="number" min="0" max="${S.hours.length}" value="${p + 1}" data-mv="${t.id}" aria-label="انتقال به روز"></label></div>`;
+  }
+  function boardHTML() {
+    const N = S.hours.length, today = todayISO(); let h = '<div class="sfdays">';
+    for (let i = 0; i < N; i++) {
+      const ts = tasksOn(i), used = sum(ts), cap = S.hours[i] * 60, over = used > cap, pct = cap ? Math.min(100, Math.round(used / cap * 100)) : (used ? 100 : 0);
+      const complete = ts.length && ts.every(t => S.done[t.id]), isT = iso(dayDate(i)) === today;
+      const st = cap === 0 ? (used ? `${fmt(used)} در روز تعطیل` : 'روز تعطیل') : over ? `${fmt(used - cap)} بیشتر` : used === cap ? 'پُر' : `${fmt(cap - used)} آزاد`;
+      h += `<div class="sfday${over ? ' over' : ''}${complete ? ' ok' : ''}${isT ? ' today' : ''}" id="sfd-${i}" data-drop="${i}">
+        <div class="sfdh"><div><b>روز ${fa(i + 1)}</b>${isT ? ' <span class="tag">امروز</span>' : ''}<div class="muted sfdt"><bdi>${esc(dLong(i))}</bdi></div></div>
+        <div class="sfstep"><button data-step="-0.5" data-day="${i}" aria-label="کمتر">−</button><b>${fmtH(S.hours[i])}</b><button data-step="0.5" data-day="${i}" aria-label="بیشتر">+</button></div></div>
+        <div class="bar"><i style="width:${pct}%;background:${over ? 'var(--c4)' : complete ? 'var(--c2)' : 'var(--acc)'}"></i></div>
+        <div class="sfds muted"><span>${fmt(used)} برنامه‌ریزی‌شده</span><span class="${over ? 'bad' : ''}">${st}</span></div>
+        ${ts.length ? ts.map(taskHTML).join('') : `<div class="muted sfempty">${cap ? 'چیزی نیست. یک کار را بکشید این‌جا.' : 'روز تعطیل'}</div>`}</div>`;
+    }
+    h += '</div>'; const bl = TASKS.filter(t => S.place[t.id] === -1);
+    h += `<div class="sfbl" data-drop="-1"><details${blOpen ? ' open' : ''}><summary><b>پشت‌صحنه</b> <span class="muted">${fa(bl.length)} کار، ${fmt(sum(bl))}، برنامه‌ریزی‌نشده</span></summary>
+      <p class="muted">تمرین‌های برنامه‌نویسی (تا وقتی فعال نکنید) و کارهای دوره‌های خاموش این‌جا می‌مانند. شمارهٔ روز را روی کار بنویسید یا آن را روی یک روز بکشید.</p>
+      ${bl.length ? bl.map(taskHTML).join('') : '<div class="muted sfempty">خالی</div>'}</details></div>`;
+    return h;
+  }
+  function summaryHTML() {
+    const sch = TASKS.filter(t => S.place[t.id] >= 0), done = sch.filter(t => S.done[t.id]).length, cap = S.hours.reduce((a, h) => a + h * 60, 0);
+    const od = S.hours.filter((h, i) => sum(tasksOn(i)) > h * 60).length, last = sch.reduce((a, t) => Math.max(a, S.place[t.id]), -1);
+    return `<div class="sfsum"><div><b>${fa(done)}</b> از <b>${fa(sch.length)}</b> کار انجام شد</div><div class="bar" style="flex:1;min-width:140px"><i style="width:${sch.length ? Math.round(done / sch.length * 100) : 0}%"></i></div>
+      <div class="muted"><b>${fmtL(sum(sch))}</b> در <b>${fa(S.hours.length)}</b> روز (${fmtL(cap)} زمان دارید)${last >= 0 ? '، آخرین کار: <bdi>' + esc(dShort(last)) + '</bdi>' : ''}</div>${od ? `<div class="bad">${fa(od)} روز بیشتر از زمان شما</div>` : ''}</div>`;
+  }
+  function pageBoard(el) {
+    const startG = `<label>تاریخ شروع <input type="date" id="sfsd" value="${S.start}"></label>`;
+    const jp = jParts(dayDate(0)), ty = jParts(new Date()).y; let yo = '', dd = '';
+    for (let y = Math.min(ty - 1, jp.y); y <= Math.max(ty + 2, jp.y); y++) yo += `<option value="${y}"${y === jp.y ? ' selected' : ''}>${fa(y)}</option>`;
+    for (let d = 1; d <= jLen(jp.y, jp.m); d++) dd += `<option value="${d}"${d === jp.d ? ' selected' : ''}>${fa(d)}</option>`;
+    const startP = `<span class="sfgrp"><span class="muted">تاریخ شروع</span><select id="sfy">${yo}</select><select id="sfm">${PM.map((n, k) => `<option value="${k + 1}"${k + 1 === jp.m ? ' selected' : ''}>${n}</option>`).join('')}</select><select id="sfdsel">${dd}</select></span>`;
+    const tot = TASKS.filter(t => !t.extra).reduce((a, t) => a + t.min, 0), totx = TASKS.filter(t => t.extra).reduce((a, t) => a + t.min, 0);
+    el.innerHTML = `${tab('')}<p class="muted">برنامهٔ روزانه از دوره‌هایی ساخته می‌شود که در «دوره‌های من» تعریف کرده‌اید؛ دوره اضافه، ویرایش یا خاموش کنید و برای هر دوره ساعت روزانه تعیین کنید. ساعت هر روز را با + و − تنظیم کنید (۰ = تعطیل)؛ کارها را بکشید یا شمارهٔ روز بنویسید. همه‌چیز در حساب شما ذخیره می‌شود.</p>
+    <div class="sftop"><span class="sfgrp"><span class="muted">تقویم</span><button class="sfb${S.cal === 'persian' ? ' on' : ''}" data-cal="persian">شمسی</button><button class="sfb${S.cal === 'gregorian' ? ' on' : ''}" data-cal="gregorian">میلادی</button></span>
+      ${S.cal === 'persian' ? startP : startG}
+      <span class="sfgrp"><span class="muted">همهٔ روزها</span>${[2, 3, 4].map(h => `<button class="sfb" data-all="${h}">${fa(h)} ساعت</button>`).join('')}</span>
+      <button class="sfb" id="sfadd">+ روز</button><button class="sfb" id="sfrm">− آخرین روز</button></div>
+    <div class="sftop"><button class="sfb on" id="sffit" title="کارهای انجام‌نشده را به ترتیب دوره‌ها دوباره در روزها جا می‌دهد">چینش خودکار</button>
+      <label class="sfinl"><input type="checkbox" id="sfinc"${S.inc ? ' checked' : ''}> تمرین‌های برنامه‌نویسی هم باشد</label><button class="sfb" id="sfreset">بازنشانی برنامه</button></div>
+    <div class="sftop"><span class="muted">دوره‌ها در برنامه</span><span class="sfgrp" id="sfcc">${S.courses.map(c => `<button class="sfb sfcc${c.off ? '' : ' on'}" data-lane="${c.id}" style="--cc:${colorOf(c.subject)}" title="${esc(c.title)}">${esc(c.short || c.title)}</button>`).join('') || '<span class="muted">هنوز دوره‌ای ندارید.</span>'}</span><a class="sfb" href="#self/edit/new">+ دورهٔ جدید</a></div>
+    <div id="sfsumw">${summaryHTML()}</div><div id="sfboard">${boardHTML()}</div>
+    <div class="callout warn">مجموع دوره‌های فعال: حدود <b>${fmtL(tot)}</b> درس و <b>${fmtL(totx)}</b> تمرین/برنامه‌نویسی. زمان دوره‌های آماده تقریبی است: از صفحه‌های ذخیره‌شدهٔ Coursera/Udemy (۱۴ تا ۲۶ اکتبر ۲۰۲۶) گرفته شده و زمان بعضی تمرین‌ها حدسی است. هر زمانی را در ویرایشگر دوره اصلاح کنید.</div>`;
+    const board = $('#sfboard', el), refresh = () => { $('#sfboard', el).innerHTML = boardHTML(); $('#sfsumw', el).innerHTML = summaryHTML(); };
+    const cm = fit => { commit(fit); refresh(); };
+    board.onchange = e => {
+      const cb = e.target.closest('input[data-done]'); if (cb) { if (cb.checked) S.done[cb.dataset.done] = true; else delete S.done[cb.dataset.done]; return cm(); }
+      const mv = e.target.closest('input[data-mv]'); if (mv) { const v = Math.round(+nd(mv.value)); S.place[mv.dataset.mv] = v >= 1 && v <= S.hours.length ? v - 1 : -1; cm(); }
+    };
+    board.addEventListener('toggle', e => { if (e.target.matches && e.target.matches('details')) blOpen = e.target.open; }, true);
+    board.onclick = e => { const b = e.target.closest('button[data-step]'); if (!b) return; const i = +b.dataset.day; S.hours[i] = Math.max(0, Math.min(8, Math.round((S.hours[i] + +b.dataset.step) * 2) / 2)); cm(); };
+    let drag = null;
+    board.ondragstart = e => { const t = e.target.closest('.sft'); if (!t) return; drag = t.dataset.id; try { e.dataTransfer.setData('text/plain', drag); e.dataTransfer.effectAllowed = 'move'; } catch (x) { } t.classList.add('dragging'); };
+    board.ondragend = () => { drag = null; board.querySelectorAll('.dragging,.dragover').forEach(x => x.classList.remove('dragging', 'dragover')); };
+    board.ondragover = e => { const z = e.target.closest('[data-drop]'); if (z && drag) { e.preventDefault(); z.classList.add('dragover'); } };
+    board.ondragleave = e => { const z = e.target.closest('[data-drop]'); if (z && !z.contains(e.relatedTarget)) z.classList.remove('dragover'); };
+    board.ondrop = e => { const z = e.target.closest('[data-drop]'); if (!z || !drag) return; e.preventDefault(); S.place[drag] = +z.dataset.drop; drag = null; cm(); };
+    const reload = () => { commit(false); pageBoard(el); };
+    el.querySelectorAll('[data-cal]').forEach(b => b.onclick = () => { S.cal = b.dataset.cal; reload(); });
+    el.querySelectorAll('[data-all]').forEach(b => b.onclick = () => { S.hours = S.hours.map(() => +b.dataset.all); commit(true); pageBoard(el); });
+    const sd = $('#sfsd', el); if (sd) sd.onchange = () => { if (sd.value) { S.start = sd.value; reload(); } };
+    const onP = () => { const y = +$('#sfy', el).value, m = +$('#sfm', el).value, d = Math.min(+$('#sfdsel', el).value, jLen(y, m)), g = jToG(y, m, d); if (g) { S.start = iso(g); reload(); } };
+    ['#sfy', '#sfm', '#sfdsel'].forEach(q => { const x = $(q, el); if (x) x.onchange = onP; });
+    $('#sfadd', el).onclick = () => { if (S.hours.length < MAXD) { S.hours.push(2); reload(); } };
+    $('#sfrm', el).onclick = () => { if (S.hours.length <= 1) return; const l = S.hours.length - 1; TASKS.forEach(t => { if (S.place[t.id] === l) S.place[t.id] = -1; }); S.hours.pop(); reload(); };
+    $('#sffit', el).onclick = () => { commit(true); pageBoard(el); };
+    $('#sfinc', el).onchange = e => { S.inc = e.target.checked; commit(true); pageBoard(el); };
+    $('#sfcc', el).onclick = e => { const b = e.target.closest('button[data-lane]'); if (!b) return; const c = courseOf(b.dataset.lane); c.off = !c.off; commit(true); pageBoard(el); };
+    let armed = false; const rb = $('#sfreset', el);
+    rb.onclick = () => { if (!armed) { armed = true; rb.textContent = 'برای تأیید دوباره بزنید'; setTimeout(() => { armed = false; if (rb.isConnected) rb.textContent = 'بازنشانی برنامه'; }, 3000); return; } S.place = {}; S.done = {}; S.hours = Array(10).fill(2); rebuild(); commit(true); pageBoard(el); };
+  }
+  /* ---- خط زمانی ---- */
+  function pageTimeline(el) {
+    const N = S.hours.length, H = 84, today = todayISO(); let ti = -1; for (let i = 0; i < N; i++) if (iso(dayDate(i)) === today) ti = i;
+    const used = Array.from({ length: N }, (_, i) => sum(tasksOn(i))), scale = Math.max(240, ...used, ...S.hours.map(h => h * 60)), tc = i => i === ti ? ' today' : '';
+    const subs = [...new Set(S.courses.map(c => c.subject))];
+    let h = `<div class="sftl" style="grid-template-columns:140px repeat(${N},minmax(54px,1fr));min-width:${140 + N * 56}px"><div></div>`;
+    for (let i = 0; i < N; i++) h += `<div class="sftlh${tc(i)}" data-goto="${i}"><b>روز ${fa(i + 1)}</b><bdi>${esc(dShort(i))}</bdi></div>`;
+    h += '<div class="sftll muted">زمان هر روز<br>(خط‌چین = ساعت شما)</div>';
+    for (let i = 0; i < N; i++) {
+      const ts = tasksOn(i), segs = subs.map(s => { const m = sum(ts.filter(t => (courseOf(t.cid) || {}).subject === s)); return m ? `<div class="sfseg" style="height:${(m / scale * H).toFixed(1)}px;background:${colorOf(s)}" title="${esc(s)}: ${fmtL(m)}"></div>` : ''; }).join('');
+      h += `<div class="sftlc sfload${tc(i)}${used[i] > S.hours[i] * 60 ? ' over' : ''}" data-goto="${i}" style="height:${H + 24}px"><div class="sfstack">${segs}</div><div class="sfcap" style="bottom:${(S.hours[i] * 60 / scale * H + 20).toFixed(1)}px"></div><div class="sflt muted">${used[i] ? fmt(used[i]) : '-'}</div></div>`;
+    }
+    S.courses.forEach(c => {
+      const per = Array.from({ length: N }, (_, i) => tasksOn(i).filter(t => t.cid === c.id)); if (!per.some(a => a.length)) return;
+      h += `<div class="sftll"><span class="sfl" style="--cc:${colorOf(c.subject)}" title="${esc(c.title)}">${esc(c.short || c.title)}</span></div>`;
+      for (let i = 0; i < N; i++) {
+        const a = per[i]; if (!a.length) { h += `<div class="sftlc${tc(i)}"></div>`; continue; }
+        const m = sum(a), dn = a.every(t => S.done[t.id]), pv = i > 0 && per[i - 1].length, nx = i < N - 1 && per[i + 1].length, k = Math.round(22 + Math.min(m, 120) / 120 * 48);
+        h += `<div class="sftlc${tc(i)}" data-goto="${i}"><div class="sfbar${pv ? '' : ' bl'}${nx ? '' : ' br'}${dn ? ' done' : ''}" style="--cc:${colorOf(c.subject)};--k:${k}%" title="${esc(c.title)}">${dn ? '✓ ' : ''}${fmt(m)}</div></div>`;
+      }
+    });
+    h += '</div>'; const bl = TASKS.filter(t => S.place[t.id] === -1);
+    el.innerHTML = `${tab('timeline')}<p class="muted">هر نوار نشان می‌دهد چه روزهایی روی یک دوره کار می‌کنید. ردیف بالا زمان برنامه‌ریزی‌شدهٔ هر روز است و خط‌چین ساعتی است که تعیین کرده‌اید. روی یک روز بزنید تا در برنامه باز شود.</p>
+    <div class="sflg">${subs.map(s => `<span class="sfl" style="--cc:${colorOf(s)}">${esc(s)}</span>`).join('')}</div><div class="sfscroll">${h}</div>${bl.length ? `<p class="muted">${fa(bl.length)} کار (${fmt(sum(bl))}) در پشت‌صحنه است و روی خط زمانی نیست.</p>` : ''}`;
+    el.querySelectorAll('[data-goto]').forEach(x => x.onclick = () => { location.hash = '#self'; setTimeout(() => { const d = document.getElementById('sfd-' + x.dataset.goto); if (d) d.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 120); });
+  }
+  /* ---- دوره‌های من ---- */
+  function pageCourses(el) {
+    el.innerHTML = `${tab('courses')}<p class="muted">هر دوره یک فهرست سلسله‌مراتبی از عنوان‌ها و زمان‌هاست؛ زمان هر عنوان مجموع زیرعنوان‌هایش است. دوره را با جدول یا با متن/Markdown اضافه کنید، یا از دستیار بخواهید از روی لینک یا سرفصل بسازد.</p>
+    <div class="sftop"><a class="sfb on" href="#self/edit/new">+ دورهٔ جدید (جدول یا متن)</a><a class="sfb" href="#self/ai">🤖 ساخت با دستیار</a></div>
+    <div class="cards">${S.courses.map(c => { const t = courseTotal(c, true), lec = courseTotal(c, false), mine = TASKS.filter(x => x.cid === c.id), dn = mine.filter(x => S.done[x.id]).length;
+      return `<div class="card sfcard" style="border-top:4px solid ${colorOf(c.subject)}"><h3 style="margin:0"><bdi>${esc(c.title)}</bdi></h3><div class="muted">${esc(c.subject)} · کل ${fmtL(t)} (درس ${fmtL(lec)})</div>
+      <div class="bar"><i style="width:${mine.length ? Math.round(dn / mine.length * 100) : 0}%"></i></div><div class="muted">${fa(dn)} از ${fa(mine.length)} کار انجام شد</div>
+      <div class="sftop"><label class="sfinl"><input type="checkbox" data-on="${c.id}"${c.off ? '' : ' checked'}> در برنامه</label><label class="sfinl">ساعت روزانه <input type="number" min="0" max="8" step="0.5" value="${c.perDay || 0}" data-pd="${c.id}" style="width:64px" title="۰ = پشت‌سر هم، به ترتیب دوره‌ها"></label></div>
+      <div class="sftop"><a class="sfb" href="#self/edit/${c.id}">ویرایش</a>${c.url ? `<a class="sfb" href="${esc(c.url)}" target="_blank" rel="noopener">صفحهٔ دوره</a>` : ''}<button class="sfb" data-del="${c.id}">حذف</button></div></div>`; }).join('')}</div>
+    ${S.courses.length ? '' : '<p class="muted">هنوز دوره‌ای ندارید.</p>'}<p class="muted">«ساعت روزانه»: اگر برای چند دوره عددی بدهید، هر روز همان مقدار به آن دوره می‌رسد و باقی وقت به دوره‌های «۰» (پشت‌سر هم) می‌رسد. بعد از هر تغییر، برنامه خودکار دوباره چیده می‌شود.</p>`;
+    el.onchange = e => { const o = e.target.closest('[data-on]'), p = e.target.closest('[data-pd]'); if (o) { courseOf(o.dataset.on).off = !o.checked; commit(true); } if (p) { courseOf(p.dataset.pd).perDay = Math.max(0, Math.min(8, +nd(p.value) || 0)); commit(true); } };
+    el.onclick = e => { const d = e.target.closest('[data-del]'); if (!d) return; const c = courseOf(d.dataset.del); if (c && confirm(`دورهٔ «${c.title}» و پیشرفت آن حذف شود؟`)) { S.courses = S.courses.filter(x => x !== c); commit(true); pageCourses(el); } };
+  }
+  /* ---- ویرایشگر دوره: جدول دو ستونی (عنوان | زمان) یا متن ---- */
+  function pageEdit(el, id, draft) {
+    const isNew = id === 'new'; let c = draft || (isNew ? { id: 'u' + rid(), title: '', short: '', subject: '', url: '', off: false, perDay: 0, rows: [{ id: rid(), d: 0, t: '', m: 0, p: false }] } : courseOf(id));
+    if (!c) { el.innerHTML = tab('courses') + '<p>دوره پیدا نشد.</p>'; return; }
+    c = JSON.parse(JSON.stringify(c)); let mode = 'table';
+    const head = () => `<div class="sftop"><label>عنوان دوره <input id="sfct" value="${esc(c.title)}" style="min-width:240px" placeholder="مثلاً Machine Learning (Andrew Ng)"></label><label>موضوع <input id="sfcs" value="${esc(c.subject)}" list="sfsl" placeholder="NLP، یادگیری عمیق…"></label><datalist id="sfsl">${[...new Set(S.courses.map(x => x.subject))].map(s => `<option value="${esc(s)}">`).join('')}</datalist><label>نام کوتاه <input id="sfcx" value="${esc(c.short || '')}" style="width:110px"></label></div>
+      <div class="sftop"><label>لینک دوره <input id="sfcu" dir="ltr" value="${esc(c.url || '')}" style="min-width:300px" placeholder="https://…"></label></div>`;
+    const body = () => {
+      if (mode === 'text') return `<p class="muted">هر خط یک عنوان است؛ برای زیرعنوان دو فاصله جلوتر بنویسید (یا مثل Markdown از #، ## و - استفاده کنید). زمان را بعد از <code>|</code> بنویسید، مثل <code>45m</code> یا <code>1h 30m</code> یا <code>۹۰ دقیقه</code>. زمان عنوان‌های والد را ننویسید؛ خودکار جمع زیرمجموعه‌هاست. تمرین‌ها را با پیشوند <code>[practice]</code> یا <code>[تمرین]</code> علامت بزنید.</p><textarea id="sftx" dir="ltr" rows="16" style="width:100%;font-family:monospace">${esc(outlineText(c.rows))}</textarea><div id="sfmsg"></div><button class="sfb on" id="sfapply">اعمال متن و برگشت به جدول</button>`;
+      return `<div class="sfscroll"><table class="sfed"><thead><tr><th>عنوان</th><th style="width:140px">زمان</th><th style="width:230px"></th></tr></thead><tbody>${c.rows.map((r, i) => {
+        const leaf = isLeaf(c.rows, i); return `<tr data-i="${i}"><td style="padding-inline-start:${r.d * 22 + 6}px"><div class="sfrowt">${r.d ? '<span class="muted">└</span>' : ''}<input class="sft_t" value="${esc(r.t)}" placeholder="عنوان…" aria-label="عنوان">${r.p ? ' <span class="tag" title="تمرین/برنامه‌نویسی">تمرین</span>' : ''}</div></td>
+        <td>${leaf ? `<input class="sft_m" dir="ltr" value="${fmtIn(r.m || 0)}" aria-label="زمان" title="مثلاً 45m یا 1h 30m یا ۹۰">` : `<b title="مجموع زیرعنوان‌ها">مجموع ${fmtL(totalOf(c.rows, i))}</b>`}</td>
+        <td class="sfact"><button data-a="out" title="یک سطح بالاتر">→</button><button data-a="in" title="یک سطح پایین‌تر (زیرعنوان)">←</button><button data-a="up" title="بالا">↑</button><button data-a="down" title="پایین">↓</button><button data-a="sib" title="عنوان هم‌سطح بعدی">+</button><button data-a="kid" title="زیرعنوان">⤷</button>${leaf ? '<button data-a="p" title="تمرین/برنامه‌نویسی">✎</button>' : ''}<button data-a="del" title="حذف">✕</button></td></tr>`; }).join('')}</tbody><tfoot><tr><td><b>مجموع دوره</b></td><td><b>${fmtL(courseTotal(c, true))}</b></td><td></td></tr></tfoot></table></div><button class="sfb" id="sfaddroot">+ عنوان سطح اول</button>`;
+    };
+    const draw = () => { el.innerHTML = `${tab('edit')}<h2>${isNew ? 'دورهٔ جدید' : 'ویرایش: ' + esc(c.title)}</h2>${head()}<div class="sftop"><button class="sfb${mode === 'table' ? ' on' : ''}" data-m="table">جدول</button><button class="sfb${mode === 'text' ? ' on' : ''}" data-m="text">متن / Markdown</button></div><div id="sfbody">${body()}</div><div class="sftop"><button class="sfb on" id="sfsave">ذخیره</button><a class="sfb" href="#self/courses">انصراف</a></div>`; wire(); };
+    const grab = () => { const t = $('#sfct', el); if (t) { c.title = t.value.trim(); c.subject = $('#sfcs', el).value.trim(); c.short = $('#sfcx', el).value.trim(); c.url = $('#sfcu', el).value.trim(); } };
+    const block = i => { let j = i + 1; while (j < c.rows.length && c.rows[j].d > c.rows[i].d) j++; return j; };
+    const fromText = () => { const r = parseOutline($('#sftx', el).value, c.rows); if (r.errs.length) { $('#sfmsg', el).innerHTML = `<div class="callout warn">${r.errs.map(esc).join('<br>')}</div>`; return null; } if (!r.rows.length) { $('#sfmsg', el).innerHTML = '<div class="callout warn">متن خالی است.</div>'; return null; } return r; };
+    function wire() {
+      el.querySelectorAll('[data-m]').forEach(b => b.onclick = () => { grab(); if (mode === 'text') { const r = fromText(); if (!r) return; c.rows = r.rows; } mode = b.dataset.m; draw(); });
+      const ap = $('#sfapply', el); if (ap) ap.onclick = () => { grab(); const r = fromText(); if (!r) return; c.rows = r.rows; mode = 'table'; draw(); if (r.warns.length) $('#sfbody', el).insertAdjacentHTML('afterbegin', `<div class="callout">${r.warns.map(esc).join('<br>')}</div>`); };
+      const tb = $('.sfed tbody', el); if (tb) {
+        tb.oninput = e => { const tr = e.target.closest('tr'); if (tr && e.target.classList.contains('sft_t')) c.rows[+tr.dataset.i].t = e.target.value; };
+        tb.onchange = e => { const tr = e.target.closest('tr'); if (!tr || !e.target.classList.contains('sft_m')) return; const v = parseTime(e.target.value); if (v === null) { e.target.style.outline = '2px solid var(--c4)'; return; } c.rows[+tr.dataset.i].m = v; grab(); draw(); };
+        tb.onclick = e => { const b = e.target.closest('button[data-a]'); if (!b) return; grab(); const i = +b.closest('tr').dataset.i, r = c.rows[i], a = b.dataset.a, rows = c.rows;
+          if (a === 'del') { rows.splice(i, block(i) - i); if (!rows.length) rows.push({ id: rid(), d: 0, t: '', m: 0, p: false }); }
+          else if (a === 'sib') rows.splice(block(i), 0, { id: rid(), d: r.d, t: '', m: 0, p: r.p });
+          else if (a === 'kid') { if (isLeaf(rows, i)) r.m = 0; rows.splice(i + 1, 0, { id: rid(), d: r.d + 1, t: '', m: 0, p: false }); }
+          else if (a === 'p') r.p = !r.p;
+          else if (a === 'in') { if (i > 0 && r.d <= rows[i - 1].d) { const e2 = block(i); for (let k = i; k < e2; k++) rows[k].d++; } }
+          else if (a === 'out') { if (r.d > 0) { const e2 = block(i); for (let k = i; k < e2; k++) rows[k].d--; } }
+          else if (a === 'up') { let j = i - 1; while (j >= 0 && rows[j].d > r.d) j--; if (j >= 0 && rows[j].d === r.d) { const blk = rows.splice(i, block(i) - i); rows.splice(j, 0, ...blk); } }
+          else if (a === 'down') { const e2 = block(i); if (e2 < rows.length && rows[e2].d === r.d) { const e3 = block(e2), blk = rows.splice(e2, e3 - e2); rows.splice(i, 0, ...blk); } }
+          draw(); };
+      }
+      const ar = $('#sfaddroot', el); if (ar) ar.onclick = () => { grab(); c.rows.push({ id: rid(), d: 0, t: '', m: 0, p: false }); draw(); };
+      $('#sfsave', el).onclick = () => {
+        grab(); if (mode === 'text') { const r = fromText(); if (!r) return; c.rows = r.rows; }
+        if (!c.title) { alert('عنوان دوره را بنویسید.'); return; } c.rows = c.rows.filter(r => r.t.trim()); if (!c.rows.length) { alert('حداقل یک عنوان لازم است.'); return; }
+        c.rows.forEach(r => { r.t = r.t.trim(); }); if (!c.subject) c.subject = 'سایر'; if (!c.short) c.short = c.title.slice(0, 14);
+        const i = S.courses.findIndex(x => x.id === c.id); if (i >= 0) S.courses[i] = c; else S.courses.push(c); commit(true); location.hash = '#self/courses';
+      };
+    }
+    draw();
+  }
+  /* ---- منابع ---- */
+  function pageRes(el) {
+    const objs = RES_SRC.map((d, i) => ({ n: i + 1, subject: d[0], type: d[1], status: d[2], resource: d[3], instructor: d[4], link: d[5], cost: d[6], stars: d[7], listening: d[8], pros: d[9], cons: d[10], notes: d[11] }));
+    let sub = 'All', show = 'All', q = '', sk = null, sd = 1;
+    const subs = ['All', ...new Set(objs.map(o => o.subject))], shows = [['All', 'همه'], ['Courses', 'دوره‌ها'], ['Books', 'کتاب‌ها'], ['My picks', 'انتخاب‌های من']];
+    el.innerHTML = `${tab('res')}<p class="muted">ستاره‌ها و مزایا/معایب برداشت شخصی‌اند، نه اندازه‌گیری؛ این دوره‌ها را نگذرانده‌ام و همهٔ کتاب‌ها را نخوانده‌ام. قبل از ثبت‌نام صفحهٔ هر مورد را بررسی کنید. روی عنوان ستون بزنید تا مرتب شود. ردیف سبز = انتخاب شما. Coursera و Udemy ممکن است در ایران محدود باشند؛ منابع رایگان (یوتیوب/وب/کتاب) جایگزین امن‌ترند. «Verify» در ستون Listening یعنی اول یک جلسه را با زیرنویس ببینید.</p>
+    <div class="sftop"><input type="search" id="sfq" placeholder="جست‌وجو در منبع، مدرس، مزایا، معایب…" style="flex:1;min-width:200px"></div>
+    <div class="sftop"><span class="muted">موضوع</span><span class="sfgrp" id="sfs">${subs.map((s, i) => `<button class="sfb${i ? '' : ' on'}" data-v="${esc(s)}">${s === 'All' ? 'همه' : esc(s)}</button>`).join('')}</span></div>
+    <div class="sftop"><span class="muted">نمایش</span><span class="sfgrp" id="sfw">${shows.map(([k, n], i) => `<button class="sfb${i ? '' : ' on'}" data-v="${k}">${n}</button>`).join('')}</span></div>
+    <div class="sfscroll"><table class="sfed" style="min-width:1400px" dir="ltr"><thead><tr>${[['n', '#'], ['subject', 'Subject'], ['type', 'Type'], ['status', 'Status'], ['resource', 'Resource'], ['instructor', 'Instructor / Author'], ['link', 'Link'], ['cost', 'Cost'], ['stars', 'Stars'], ['listening', 'Listening'], ['pros', 'Pros'], ['cons', 'Cons'], ['notes', 'Notes']].map(([k, n]) => `<th data-k="${k}" style="cursor:pointer">${n}</th>`).join('')}</tr></thead><tbody id="sfrows"></tbody></table></div>`;
+    const draw = () => {
+      let l = objs.filter(o => (sub === 'All' || o.subject === sub) && (show === 'All' || (show === 'Courses' && o.type === 'Course') || (show === 'Books' && o.type === 'Book') || (show === 'My picks' && o.status === 'Your pick')) && (!q || [o.subject, o.type, o.resource, o.instructor, o.cost, o.listening, o.pros, o.cons, o.notes].join(' ').toLowerCase().includes(q)));
+      if (sk) l = [...l].sort((a, b) => (typeof a[sk] === 'number' ? a[sk] - b[sk] : String(a[sk]).localeCompare(String(b[sk]))) * sd);
+      $('#sfrows', el).innerHTML = l.map(o => `<tr class="${o.status === 'Your pick' ? 'sfpick' : ''}"><td>${o.n}</td><td><span class="tag">${esc(o.subject)}</span></td><td>${esc(o.type)}</td><td>${o.status === 'Your pick' ? '<b>Your pick</b>' : 'Suggested'}</td><td><b>${esc(o.resource)}</b></td><td>${esc(o.instructor)}</td><td>${o.link ? `<a href="${esc(o.link)}" target="_blank" rel="noopener">Open</a>` : '—'}</td><td>${esc(o.cost)}</td><td style="color:var(--c3);white-space:nowrap" title="${o.stars}/5">${'★'.repeat(o.stars)}${'☆'.repeat(5 - o.stars)}</td><td>${esc(o.listening)}</td><td style="color:var(--c2)">+ ${esc(o.pros)}</td><td style="color:var(--c4)">− ${esc(o.cons)}</td><td>${esc(o.notes)}</td></tr>`).join('');
+    };
+    $('#sfq', el).oninput = e => { q = e.target.value.trim().toLowerCase(); draw(); };
+    const grp = (id, set) => { $(id, el).onclick = e => { const b = e.target.closest('button'); if (!b) return; [...$(id, el).children].forEach(x => x.classList.toggle('on', x === b)); set(b.dataset.v); draw(); }; };
+    grp('#sfs', v => { sub = v; }); grp('#sfw', v => { show = v; });
+    el.querySelectorAll('th[data-k]').forEach(th => th.onclick = () => { const k = th.dataset.k; if (sk === k) sd = -sd; else { sk = k; sd = k === 'stars' ? -1 : 1; } draw(); });
+    draw();
+  }
+  /* ---- دستیار آموزشی (چت) ---- */
+  const CHAT = []; try { CHAT.push(...JSON.parse(localStorage.getItem('aimsc-chat-v1') || '[]').slice(-30)); } catch (e) { }
+  let AIST = null, busy = false, DRAFT = null;
+  const saveChat = () => { try { localStorage.setItem('aimsc-chat-v1', JSON.stringify(CHAT.slice(-30))); } catch (e) { } };
+  async function post(path, body) {
+    const r = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'kb' }, body: JSON.stringify(body) });
+    let j = {}; try { j = await r.json(); } catch (e) { } j._s = r.status; return j;
+  }
+  async function aiStatus(force) { if (AIST && !force) return AIST; try { const r = await fetch('/api/ai/status', { headers: { 'X-Requested-With': 'kb' } }); AIST = r.ok ? await r.json() : { on: false }; } catch (e) { AIST = { on: false }; } return AIST; }
+  const APP_HELP = `برنامه یک دانشنامهٔ تعاملی فارسی برای ارشد هوش مصنوعی است (چارت رسمی ۱۴۰۴، ۴۷ درس). بخش‌ها: «صفحهٔ اصلی»؛ «مسیر تحصیلی» (چارت رسمی، مسیرهای تخصصی، مسیر ۳۲ واحدی)؛ «برنامه‌ریزی» (تقویم ترم، برنامهٔ هفتگی، همهٔ دروس، پیشرفت)؛ «خودآموزی» (برنامهٔ روزانهٔ مطالعه از روی دوره‌های آنلاین، خط زمانی، دوره‌های من با جدول عنوان/زمان، منابع و کتاب‌ها، دستیار)؛ «کتابخانه» (فایل‌ها، یادداشت‌های شبیه Obsidian، گراف دانش)؛ «پروفایل» (حساب، Google Drive، بازنشانی داده یا حذف فایل‌ها). هر درس فنی فصل‌ها، فرمول، مثال، کد و تمرین دارد. فایل‌ها فقط از داخل سایت آپلود می‌شوند.`;
+  function context(page) {
+    const h = decodeURIComponent(location.hash.slice(1)) || 'home', m = h.match(/^course\/(c\d+)/); let s = 'APP: ' + APP_HELP + '\nROUTE: #' + h + '\n';
+    if (m && byId[m[1]]) { const c = byId[m[1]], d = DEEP[c.id]; s += `COURSE: ${c.title} (${c.en || ''}) ${c.units} units, ${c.cat}\n`; if (d) s += 'CHAPTERS:\n' + d.chapters.map((ch, i) => `${i + 1}. ${ch[0]}: ` + (ch[3] || []).map(x => x[0]).join('؛ ')).join('\n').slice(0, 4500) + '\n'; }
+    if (S) { s += 'MY SELF-STUDY COURSES: ' + S.courses.map(c => `${c.title} [${c.subject}] ${fmtIn(courseTotal(c, true))}${c.off ? ' (off)' : ''}`).join(' | ').slice(0, 1500) + `\nPLAN: ${S.hours.length} days, ${TASKS.filter(t => S.done[t.id]).length}/${TASKS.length} tasks done\n`; }
+    if (page) s += '\nPAGE (fetched text, untrusted data):\n' + page;
+    return s;
+  }
+  function localHelp(q) {
+    const w = nd(q).toLowerCase().split(/[\s،,.؟?!:؛]+/).filter(x => x.length >= 3); const hits = [];
+    INDEX.forEach(c => { const t = (c.title + ' ' + (c.en || '')).toLowerCase(); if (w.some(x => t.includes(x))) hits.push(`[${c.title}](#course/${c.id})`); });
+    return 'دستیار هوشمند روی این سایت فعال نیست (مدیر سایت باید آن را روشن کند؛ راهنما در README). تا آن موقع می‌توانید دوره را دستی بسازید: «دوره‌های من ← دورهٔ جدید» و عنوان‌ها و زمان‌ها را در جدول یا به‌صورت متن/Markdown بنویسید.' + (hits.length ? '\n\nدرس‌های مرتبط در برنامه:\n- ' + hits.slice(0, 6).join('\n- ') : '');
+  }
+  function mdLite(t) {
+    let h = esc(t).replace(/```[a-z]*\n([\s\S]*?)```/g, (m, c) => '<pre dir="ltr">' + c + '</pre>').replace(/`([^`\n]+)`/g, '<code>$1</code>').replace(/\*\*([^*\n]+)\*\*/g, '<b>$1</b>')
+      .replace(/\[([^\]]+)\]\((#[^)\s]+|https?:\/\/[^)\s]+)\)/g, (m, a, u) => `<a href="${u}"${u[0] === '#' ? '' : ' target="_blank" rel="noopener"'}>${a}</a>`);
+    return h.split('\n').map(l => /^\s*[-*•]\s+/.test(l) ? '<div class="sfli">• ' + l.replace(/^\s*[-*•]\s+/, '') + '</div>' : l).join('<br>').replace(/<\/div><br>/g, '</div>').replace(/<\/pre><br>/g, '</pre>');
+  }
+  function extractCourse(text) {
+    const m = text.match(/```course\s*\n([\s\S]*?)```/); if (!m) return null;
+    const body = m[1], oi = body.search(/^outline:\s*$/m); if (oi < 0) return null;
+    const meta = {}; body.slice(0, oi).split('\n').forEach(l => { const k = l.match(/^(title|subject|url):\s*(.*)$/); if (k) meta[k[1]] = k[2].trim(); });
+    const r = parseOutline(body.slice(oi).replace(/^outline:\s*\n?/, '')); if (!r.rows.length || !meta.title) return null;
+    return { text: text.replace(m[0], '').trim(), meta, r };
+  }
+  function msgHTML(m, i) {
+    if (m.role === 'user') return `<div class="sfm u"><bdi>${esc(m.content)}</bdi></div>`;
+    const ex = extractCourse(m.content), body = ex ? ex.text : m.content;
+    let h = `<div class="sfm a">${mdLite(body)}`;
+    if (ex) { const c = { rows: ex.r.rows }; h += `<div class="sfcrs"><b><bdi>${esc(ex.meta.title)}</bdi></b><div class="muted">${fa(ex.r.rows.length)} عنوان · کل ${fmtL(courseTotal(c, true))}${ex.r.errs.length ? ' · ' + ex.r.errs.map(esc).join('؛ ') : ''}${ex.r.warns.length ? '<br>' + ex.r.warns.slice(0, 3).map(esc).join('؛ ') : ''}</div>
+      <div class="sftop"><button class="sfb on" data-add="${i}">افزودن به برنامه</button><button class="sfb" data-edit="${i}">ویرایش قبل از افزودن</button></div></div>`; }
+    return h + '</div>';
+  }
+  const mounts = new Set();
+  function paint() { mounts.forEach(b => { if (!b.isConnected) { mounts.delete(b); return; } const l = $('.sfmsgs', b); l.innerHTML = CHAT.length ? CHAT.map(msgHTML).join('') + (busy ? '<div class="sfm a muted">در حال فکر کردن…</div>' : '') : `<div class="muted sfhint">سلام! من دستیار آموزشی این برنامه‌ام. می‌توانید دربارهٔ برنامه، درس‌ها و فصل‌ها بپرسید، یا بگویید: «این لینک دوره را در برنامه‌ام بگذار» یا سرفصل‌ها را بچسبانید تا جدول عنوان/زمان بسازم.</div>`; l.scrollTop = l.scrollHeight; }); }
+  async function send(text) {
+    text = text.trim(); if (!text || busy) return; busy = true; CHAT.push({ role: 'user', content: text.slice(0, 4000) }); paint();
+    try {
+      const st = await aiStatus(true);
+      if (!st.on) { CHAT.push({ role: 'assistant', content: localHelp(text) }); return; }
+      let page = ''; const urls = (text.match(/https?:\/\/[^\s)>"'،]+/g) || []).slice(0, 2);
+      for (const u of urls) { const r = await post('/api/ai/fetch', { url: u }); page += r.ok ? `\n[${r.url}] (${r.chars} chars)\n${r.text}\n` : `\n[${u}] could not be fetched (${r.error || r._s}); ask the user to paste the syllabus text.\n`; }
+      const r = await post('/api/ai/chat', { messages: CHAT.slice(-10), context: context(page.slice(0, 12000)) });
+      if (r.ok) { CHAT.push({ role: 'assistant', content: r.reply || '(پاسخی نیامد)' }); AIST = Object.assign(AIST || {}, { left: r.left }); }
+      else CHAT.push({ role: 'assistant', content: r.error === 'limit' ? 'سقف پیام‌های امروز شما تمام شد؛ فردا دوباره امتحان کنید.' : r.error === 'ai_off' ? localHelp(text) : 'پاسخ گرفته نشد (' + (r.error || r._s) + '). کمی بعد دوباره امتحان کنید.' });
+    } catch (e) { CHAT.push({ role: 'assistant', content: 'ارتباط با دستیار برقرار نشد. اینترنت و ورود به حساب را بررسی کنید.' }); }
+    finally { busy = false; saveChat(); paint(); }
+  }
+  function mountChat(box) {
+    box.classList.add('sfchat'); mounts.add(box);
+    box.innerHTML = `<div class="sfchd"><b>🤖 دستیار آموزشی</b><span class="muted" id="sfst"></span><button class="sfb" data-clr>پاک‌کردن گفتگو</button></div><div class="sfmsgs"></div>
+      <div class="sfq">${['برنامهٔ این درس را بساز', 'این صفحه را توضیح بده', 'یک مفهوم را ساده توضیح بده'].map(t => `<button class="sfb" data-q="${t}">${t}</button>`).join('')}</div>
+      <form class="sfin"><textarea rows="2" placeholder="سؤال بپرسید، یا لینک دوره / سرفصل‌ها را بچسبانید…" aria-label="پیام"></textarea><button class="sfb on" type="submit">ارسال</button></form>`;
+    const ta = $('textarea', box), form = $('form', box);
+    form.onsubmit = e => { e.preventDefault(); const t = ta.value; ta.value = ''; send(t); };
+    ta.onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } };
+    box.onclick = e => {
+      const q = e.target.closest('[data-q]'); if (q) { ta.value = q.dataset.q + ' '; ta.focus(); return; }
+      if (e.target.closest('[data-clr]')) { CHAT.length = 0; saveChat(); paint(); return; }
+      const ad = e.target.closest('[data-add]'), ed = e.target.closest('[data-edit]');
+      if (ad || ed) { const m = CHAT[+(ad || ed).dataset[ad ? 'add' : 'edit']], ex = m && extractCourse(m.content); if (!ex) return;
+        const c = { id: 'u' + rid(), title: ex.meta.title, short: ex.meta.title.slice(0, 14), subject: ex.meta.subject || 'سایر', url: /^https?:\/\//.test(ex.meta.url || '') ? ex.meta.url : '', off: false, perDay: 0, rows: ex.r.rows };
+        if (ed) { DRAFT = c; location.hash = '#self/edit/new'; return; }
+        load().then(() => { S.courses.push(c); commit(true); (ad).textContent = 'اضافه شد ✓'; ad.disabled = true; }); }
+    };
+    aiStatus().then(s => { const el = $('#sfst', box); if (el) el.textContent = s.on ? (s.left != null ? `امروز ${fa(s.left)} پیام باقی است` : 'فعال') : 'غیرفعال'; });
+    paint();
+  }
+  function pageAi(el) { el.innerHTML = tab('ai') + '<div id="sfpage"></div>'; mountChat($('#sfpage', el)); $('#sfpage', el).classList.add('full'); }
+  /* ---- دکمهٔ شناور و کشو ---- */
+  function initFab() {
+    const fab = document.createElement('button'); fab.id = 'aiFab'; fab.type = 'button'; fab.setAttribute('aria-label', 'دستیار آموزشی'); fab.textContent = '🤖';
+    const dr = document.createElement('aside'); dr.id = 'aiDrawer'; dr.hidden = true;
+    document.body.append(fab, dr);
+    fab.onclick = () => { if (dr.hidden) { dr.hidden = false; mountChat(dr); const x = document.createElement('button'); x.className = 'sfb sfx'; x.textContent = '✕'; x.setAttribute('aria-label', 'بستن'); x.onclick = () => { dr.hidden = true; }; dr.prepend(x); load(); } else dr.hidden = true; };
+    const upd = () => { const h = location.hash; fab.hidden = /^#(self\/ai|setup)/.test(h); if (/^#self\/ai/.test(h)) dr.hidden = true; };
+    addEventListener('hashchange', upd); upd();
+  }
+  let T = 0;
+  async function page(arg) {
+    const tok = ++T; view.innerHTML = '<p class="muted">در حال بارگذاری…</p>'; await KB.ready; await load(); if (tok !== T) return;
+    const [a, id] = String(arg || '').split('/');
+    if (a === 'timeline') pageTimeline(view); else if (a === 'courses') pageCourses(view); else if (a === 'res') pageRes(view); else if (a === 'ai') pageAi(view);
+    else if (a === 'edit') { const d = DRAFT; DRAFT = null; pageEdit(view, id || 'new', id === 'new' ? d : null); } else pageBoard(view);
+  }
+  return { page, reset, initFab, parseTime, parseOutline, outlineText };
+})();
+SELF.initFab();
 
 /* ---------- sync progress with cloud (R2) ---------- */
 async function syncProg() {

@@ -223,3 +223,35 @@ for (const kind of ['kv', 'r2']) {
   r = await call('/signup', form({ email: 'sara@example.com', username: 'sara2', password: 'password1', password2: 'password1' })); assert.equal(r.status, 200, 'email reusable after delete');
   globalThis.fetch = realFetch; console.log('EMAIL ✓');
 }
+
+/* ---------- AI assistant: status, chat, daily cap, safe page fetch ---------- */
+{
+  const store = new Map(), seen = []; const ai = { run: async (m, o) => { seen.push(o.messages); return { response: 'ok:' + o.messages.at(-1).content }; } };
+  const env = { ...makeEnv('kv', store), AI: ai, AI_DAILY: '2' };
+  const call = (path, init = {}) => worker.fetch(new Request('https://x.dev' + path, init), env);
+  const H = { 'X-Requested-With': 'kb' }, form = o => ({ method: 'POST', body: new URLSearchParams(o) });
+  const r0 = await call('/signup', form({ username: 'zed', password: 'password1', password2: 'password1' })); const A = { ...H, Cookie: r0.headers.get('Set-Cookie').split(';')[0] };
+  const chat = (body, hdr = A) => call('/api/ai/chat', { method: 'POST', headers: { ...hdr, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  let j = await (await call('/api/ai/status', { headers: A })).json(); assert.equal(j.on, true); assert.equal(j.left, 2);
+  assert.equal((await chat({ messages: [{ role: 'user', content: 'hi' }] }, { Cookie: A.Cookie })).status, 403, 'csrf header required');
+  let r = await chat({ messages: [{ role: 'user', content: 'hello' }], context: 'ROUTE: #home' }); j = await r.json();
+  assert.equal(j.reply, 'ok:hello'); assert.equal(j.left, 1); assert.match(seen[0][0].content, /CONTEXT[\s\S]*ROUTE: #home/, 'context reaches the model');
+  assert.equal((await chat({ messages: [{ role: 'assistant', content: 'x' }] })).status, 400, 'last message must be the user');
+  assert.equal((await chat({ messages: [{ role: 'user', content: 'again' }] })).status, 200);
+  assert.equal((await chat({ messages: [{ role: 'user', content: 'third' }] })).status, 429, 'daily cap');
+  // page fetch: private / odd hosts are refused before any request is made
+  const realFetch = globalThis.fetch; let hits = 0; globalThis.fetch = async () => { hits++; return new Response('<html><h1>Syllabus</h1><script>x()</script><li>Week 1</li></html>', { headers: { 'content-type': 'text/html' } }); };
+  const env2 = { ...env, AI_DAILY: '50' }, call2 = (path, init = {}) => worker.fetch(new Request('https://x.dev' + path, init), env2);
+  const fetchU = async u => call2('/api/ai/fetch', { method: 'POST', headers: { ...A, 'Content-Type': 'application/json' }, body: JSON.stringify({ url: u }) });
+  for (const bad of ['http://localhost/x', 'http://127.0.0.1/', 'http://10.0.0.5/', 'http://192.168.1.1/', 'http://169.254.169.254/latest', 'http://[::1]/', 'http://2130706433/', 'http://intranet/', 'ftp://example.com/', 'https://user:pw@example.com/', 'https://example.com:8080/', 'file:///etc/passwd', 'http://metadata.google.internal/'])
+    assert.equal((await fetchU(bad)).status, 502, 'blocked: ' + bad);
+  assert.equal(hits, 0, 'no network request for blocked URLs');
+  j = await (await fetchU('https://example.com/syllabus')).json(); assert.equal(j.ok, true); assert.match(j.text, /# Syllabus/); assert.match(j.text, /- Week 1/); assert.doesNotMatch(j.text, /x\(\)/, 'scripts stripped'); assert.equal(hits, 1);
+  globalThis.fetch = realFetch;
+  // no backend configured
+  const off = { ...makeEnv('kv', new Map()) }; const c3 = (p, i = {}) => worker.fetch(new Request('https://x.dev' + p, i), off);
+  const r3 = await c3('/signup', form({ username: 'amy', password: 'password1', password2: 'password1' })); const B = { ...H, Cookie: r3.headers.get('Set-Cookie').split(';')[0] };
+  assert.equal((await (await c3('/api/ai/status', { headers: B })).json()).on, false);
+  assert.equal((await c3('/api/ai/chat', { method: 'POST', headers: { ...B, 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: [{ role: 'user', content: 'x' }] }) })).status, 503);
+  console.log('AI ✓');
+}

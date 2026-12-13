@@ -5,3 +5,10 @@ SESSION_SECRET=any-long-random-string
 # GDRIVE_CLIENT_ID=
 # GDRIVE_CLIENT_SECRET=
 # GDRIVE_REFRESH_TOKEN=
+
+# دستیار هوشمند (اختیاری): یکی از دو حالت. روی Cloudflare به‌صورت خودکار از Workers AI استفاده می‌شود.
+# برای اجرای محلی/سرور، هر سرویس سازگار با OpenAI (مثلاً Groq یا OpenRouter) را بدهید:
+# AI_BASE_URL=https://api.groq.com/openai/v1
+# AI_API_KEY=...
+# AI_MODEL=llama-3.3-70b-versatile
+# AI_DAILY=40
