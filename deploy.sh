@@ -8,6 +8,19 @@
 #   ./deploy.sh --github             create a GitHub repo and push
 set -euo pipefail
 cd "$(dirname "$0")"
+# Termux: phone shared storage (/storage/..., /sdcard/...) cannot run programs (esbuild fails with EACCES).
+# Work from a copy in the home folder instead; the copy is refreshed on every run, state files are kept.
+case "$(pwd -P)" in
+  /storage/*|/sdcard/*|/mnt/sdcard/*)
+    if [ -n "${PREFIX:-}" ]; then
+      DEST="$HOME/AI_MSc_QIAU"
+      echo "==> Shared storage can't run programs. Using a copy in $DEST"
+      mkdir -p "$DEST"
+      tar -C "$(pwd -P)" --exclude=./node_modules --exclude=./.git -cf - . | tar -C "$DEST" -xf -
+      cd "$DEST"; rm -rf node_modules/.cache 2>/dev/null || true
+      exec bash deploy.sh "$@"
+    fi;;
+esac
 if ! command -v node >/dev/null; then
   echo "Node.js is not installed (version 18 or newer is required)."
   CMD=""
